@@ -356,3 +356,6 @@ date,sport,game_id,away_team,home_team,away_score,home_score,pick_type,side,team
 2026-11-27,basketball_nba,428050645d1dc8b16d84287e21de55fa,Denver Nuggets,Utah Jazz,120,107,ml,home,Utah Jazz,350,0.11,0.4599,moderate,0.5811,loss,-1.0,2026-11-28T11:29:21
 2026-11-27,basketball_nba,592a440c590415d43f5ffbfd922cd41e,Golden State Warriors,Portland Trail Blazers,94,116,ml,away,Golden State Warriors,241,0.0854,0.2556,moderate,0.5674,loss,-1.0,2026-11-28T11:29:21
 2026-11-27,americanfootball_ncaaf,6a08fbc3f2fce16533f36dccc4dce347,Florida Gators,Florida State Seminoles,26,10,ml,home,Florida State Seminoles,550,0.1225,0.7683,strong,0.5579,loss,-1.0,2026-11-28T11:29:22
+2026-11-28,americanfootball_ncaaf,61a2b3c7f905b33b86e1ea178a885325,Kansas State Wildcats,Iowa State Cyclones,20,38,ml,away,Kansas State Wildcats,593,0.1414,0.9538,strong,0.6118,loss,-1.0,2026-11-29T11:41:11
+2026-11-28,americanfootball_ncaaf,7677bcc8f40717d8275f5fe3b5f5fb0e,Cincinnati Bearcats,BYU Cougars,10,42,ats,ats-away,Cincinnati Bearcats +22.5,100,0.0719,0.1438,strong,0.5719,loss,-1.0,2026-11-29T11:41:11
+2026-11-28,americanfootball_ncaaf,ab91c66dfce2e452eb546cde1cf61879,USC Trojans,UCLA Bruins,45,10,ml,home,UCLA Bruins,200,0.1343,0.3736,strong,0.7713,loss,-1.0,2026-11-29T11:41:11
