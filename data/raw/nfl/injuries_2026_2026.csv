@@ -1534,16 +1534,42 @@ season,week,team,full_name,position,report_status
 2026,11,WAS,Amik Robertson,CB,Questionable
 2026,11,WAS,Rachaad White,RB,Questionable
 2026,11,WAS,Jacory Croskey-Merritt,RB,Questionable
+2026,12,ARI,Hunter Long,TE,Questionable
+2026,12,ARI,Zachary Carter,DT,Out
+2026,12,ARI,Jon Gaines II,G,Out
+2026,12,ARI,Cody Simon,LB,Questionable
+2026,12,ARI,Karson Sharar,LB,Questionable
+2026,12,ARI,Carson Beck,QB,Out
+2026,12,ATL,Jahan Dotson,WR,Out
+2026,12,ATL,DeMarcco Hellams,S,Out
+2026,12,ATL,Matthew Bergeron,G,Out
+2026,12,ATL,Billy Bowman Jr.,CB,Out
+2026,12,ATL,Zachariah Branch,WR,Out
+2026,12,BAL,Nnamdi Madubuike,DT,Out
+2026,12,BAL,Jaylinn Hawkins,S,Out
+2026,12,BAL,Olaivavega Ioane,G,Out
 2026,12,BUF,Christian Benford,CB,Questionable
 2026,12,BUF,O'Cyrus Torrence,G,Questionable
 2026,12,BUF,Dorian Williams,LB,Questionable
 2026,12,BUF,Dalton Kincaid,TE,Questionable
 2026,12,BUF,T.J. Sanders,DE,Questionable
+2026,12,CAR,Bobby Okereke,LB,Out
+2026,12,CAR,Feleipe Franks,TE,Questionable
+2026,12,CAR,Patrick Jones II,LB,Out
+2026,12,CAR,Thomas Incoom,LB,Questionable
+2026,12,CAR,Jonathon Brooks,RB,Questionable
 2026,12,CHI,Elijah Hicks,S,Out
 2026,12,CHI,D'Marco Jackson,LB,Questionable
 2026,12,CHI,Kyler Gordon,CB,Out
 2026,12,CHI,Roschon Johnson,RB,Out
 2026,12,CHI,Tyrique Stevenson,CB,Questionable
+2026,12,CIN,Jalen Davis,CB,Doubtful
+2026,12,CIN,Dalton Risner,G,Out
+2026,12,CIN,Tee Higgins,WR,Questionable
+2026,12,CIN,Andrei Iosivas,WR,Questionable
+2026,12,CLE,Derek Barnett,DE,Out
+2026,12,CLE,Denzel Boston,WR,Questionable
+2026,12,CLE,Austin Barber,G,Questionable
 2026,12,DAL,P.J. Locke,S,Out
 2026,12,DAL,Jalen Thompson,S,Questionable
 2026,12,DAL,Jake Ferguson,TE,Out
@@ -1566,6 +1592,22 @@ season,week,team,full_name,position,report_status
 2026,12,GB,Bo Melton,WR,Questionable
 2026,12,GB,Skyy Moore,WR,Questionable
 2026,12,GB,Travis Glover,G,Questionable
+2026,12,HOU,Danielle Hunter,DE,Out
+2026,12,HOU,Brevin Jordan,TE,Out
+2026,12,HOU,Jacob Hummel,LB,Questionable
+2026,12,HOU,Kayshon Boutte,WR,Out
+2026,12,HOU,Keylan Rutledge,G,Out
+2026,12,IND,Charvarius Ward,CB,Out
+2026,12,IND,Jerry Tillery,DT,Out
+2026,12,IND,Andrew Ogletree,TE,Questionable
+2026,12,IND,Will Mallory,TE,Out
+2026,12,IND,Jalen Travis,T,Out
+2026,12,IND,Seth McGowan,RB,Out
+2026,12,JAX,Patrick Mekari,G,Out
+2026,12,JAX,Robert Hainsey,C,Questionable
+2026,12,JAX,Parker Washington,WR,Out
+2026,12,JAX,BJ Green II,DE,Out
+2026,12,JAX,Bhayshul Tuten,RB,Out
 2026,12,KC,Jaylon Moore,T,Out
 2026,12,KC,Noah Gray,TE,Questionable
 2026,12,KC,Kenneth Walker III,RB,Out
@@ -1574,9 +1616,76 @@ season,week,team,full_name,position,report_status
 2026,12,LA,Coleman Shelton,C,Out
 2026,12,LA,Steve Avila,G,Out
 2026,12,LA,Terrance Ferguson,TE,Out
+2026,12,LAC,Dalvin Tomlinson,DT,Questionable
+2026,12,LAC,David Njoku,TE,Questionable
+2026,12,LAC,Justin Herbert,QB,Out
+2026,12,LAC,Kendall Williamson,S,Questionable
+2026,12,LAC,Keaton Mitchell,RB,Out
+2026,12,LAC,Daiyan Henley,LB,Out
+2026,12,LAC,Tuli Tuipulotu,DE,Questionable
+2026,12,LAC,Tarheeb Still,CB,Questionable
+2026,12,LAC,Akheem Mesidor,DE,Doubtful
+2026,12,LAC,Brenen Thompson,WR,Doubtful
+2026,12,LV,Adam Butler,DT,Out
+2026,12,LV,Patrick Johnson,DE,Questionable
+2026,12,LV,Darrell Luter Jr.,CB,Questionable
+2026,12,LV,Brock Bowers,TE,Questionable
+2026,12,LV,Jackson Powers-Johnson,G,Out
+2026,12,LV,Tonka Hemingway,DT,Out
+2026,12,LV,JJ Pegues,DT,Questionable
+2026,12,LV,Tim Keenan III,DT,Out
+2026,12,MIA,Bradley Pinion,P,Out
+2026,12,MIA,Ronnie Harrison,LB,Questionable
+2026,12,MIA,Jared Wayne,WR,Out
+2026,12,MIA,Julius Brents,CB,Out
+2026,12,MIN,Harrison Smith,S,Questionable
+2026,12,MIN,Isaiah Rodgers,CB,Out
+2026,12,MIN,Christian Darrisaw,T,Out
+2026,12,MIN,Jordan Addison,WR,Out
+2026,12,NE,Carlton Davis III,CB,Out
+2026,12,NE,A.J. Brown,WR,Out
+2026,12,NE,Reggie Gilliam,FB,Questionable
+2026,12,NE,Alijah Vera-Tucker,G,Questionable
+2026,12,NE,Christian Barmore,DT,Questionable
+2026,12,NE,Romeo Doubs,WR,Out
+2026,12,NE,Walter Rouse,T,Questionable
+2026,12,NE,Drake Maye,QB,Out
+2026,12,NO,Noah Fant,TE,Questionable
+2026,12,NO,Juwan Johnson,TE,Out
+2026,12,NO,Asim Richards,T,Questionable
+2026,12,NO,Taliese Fuaga,T,Questionable
+2026,12,NYG,Shelby Harris,DT,Out
+2026,12,NYG,Elijah Campbell,S,Out
+2026,12,NYG,Andru Phillips,CB,Questionable
+2026,12,NYJ,David Onyemata,DT,Out
+2026,12,NYJ,Harrison Phillips,DT,Questionable
+2026,12,NYJ,T'Vondre Sweat,DT,Questionable
+2026,12,NYJ,Omar Cooper Jr.,WR,Out
 2026,12,PHI,Jonathan Jones,CB,Out
 2026,12,PHI,Arnold Ebiketie,LB,Out
 2026,12,PIT,Cole Holcomb,LB,Questionable
 2026,12,PIT,Alex Highsmith,LB,Out
 2026,12,PIT,Ben Skowronek,WR,Out
 2026,12,PIT,Gennings Dunker,G,Out
+2026,12,SEA,Jarran Reed,DT,Out
+2026,12,SEA,Quenton Nelson,G,Out
+2026,12,SEA,Abraham Lucas,T,Out
+2026,12,SF,Mike Evans,WR,Questionable
+2026,12,SF,Siran Neal,S,Questionable
+2026,12,SF,Dre Greenlaw,LB,Questionable
+2026,12,SF,Austen Pleasants,T,Questionable
+2026,12,SF,Brock Purdy,QB,Out
+2026,12,SF,Upton Stout,CB,Questionable
+2026,12,SF,Jordan Watkins,WR,Out
+2026,12,TB,Christian Rozeboom,LB,Questionable
+2026,12,TB,Antoine Winfield Jr.,S,Out
+2026,12,TB,SirVocea Dennis,LB,Questionable
+2026,12,TB,Josh Hayes,CB,Out
+2026,12,TB,Jalen McMillan,WR,Questionable
+2026,12,TB,Elijah Simmons,DT,Questionable
+2026,12,TB,Benjamin Morrison,CB,Out
+2026,12,TEN,Terrell Burgess,S,Out
+2026,12,TEN,Dan Moore Jr.,T,Questionable
+2026,12,TEN,Cordale Flott,CB,Out
+2026,12,TEN,Fernando Carmona,G,Questionable
+2026,12,WAS,Amik Robertson,CB,Out
