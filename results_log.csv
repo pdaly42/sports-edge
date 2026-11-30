@@ -360,3 +360,5 @@ date,sport,game_id,away_team,home_team,away_score,home_score,pick_type,side,team
 2026-11-28,americanfootball_ncaaf,7677bcc8f40717d8275f5fe3b5f5fb0e,Cincinnati Bearcats,BYU Cougars,10,42,ats,ats-away,Cincinnati Bearcats +22.5,100,0.0719,0.1438,strong,0.5719,loss,-1.0,2026-11-29T11:41:11
 2026-11-28,americanfootball_ncaaf,ab91c66dfce2e452eb546cde1cf61879,USC Trojans,UCLA Bruins,45,10,ml,home,UCLA Bruins,200,0.1343,0.3736,strong,0.7713,loss,-1.0,2026-11-29T11:41:11
 2026-11-29,americanfootball_nfl,f7d3ae7a8fe2438cef7d7d7bc67e31db,New Orleans Saints,Cincinnati Bengals,9,19,ats,ats-away,New Orleans Saints +9.5,-137,0.0732,-0.0084,strong,0.5732,loss,-1.0,2026-11-29T21:06:04
+2026-11-29,americanfootball_nfl,60d0c074801985c1062795362a24200e,Baltimore Ravens,Houston Texans,23,26,ml,home,Houston Texans,340,0.122,0.4796,strong,0.6209,win,3.4,2026-11-30T13:11:50
+2026-11-29,americanfootball_nfl,eaa993c3d62d6b5aeb6142cdd7862fd5,Las Vegas Raiders,Cleveland Browns,16,13,ats,ats-away,Las Vegas Raiders +6.0,-109,0.0438,0.0427,moderate,0.5438,win,0.9174,2026-11-30T13:11:50
