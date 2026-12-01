@@ -1,0 +1,247 @@
+{
+  "generated_at": "2026-12-01T03:28:18.665628+00:00",
+  "date": "2026-12-01",
+  "odds_available": true,
+  "games": [
+    {
+      "id": "968478b41b6e76e76d67c222a52b2506",
+      "sport": "basketball_nba",
+      "sport_label": "NBA",
+      "commence_time": "2026-12-02T00:10:00Z",
+      "home_team": "Cleveland Cavaliers",
+      "away_team": "Indiana Pacers",
+      "home_odds": -156,
+      "away_odds": 133,
+      "spread": {
+        "point": -3.5,
+        "price": -110
+      },
+      "total": {
+        "line": 237.5,
+        "over": -108,
+        "under": -112
+      },
+      "model_home_prob": 0.5727,
+      "model_away_prob": 0.4273,
+      "model_home_prob_shrunk": 0.5825,
+      "model_away_prob_shrunk": 0.4175,
+      "home_no_vig_prob": 0.5868,
+      "away_no_vig_prob": 0.4132,
+      "home_edge": -0.0042,
+      "away_edge": 0.0042,
+      "home_ev": -0.044,
+      "away_ev": -0.0273,
+      "home_kelly": 0.0,
+      "away_kelly": 0.0,
+      "best_bet": null
+    },
+    {
+      "id": "3247d10b995acdf0f33dcc9a9a41b199",
+      "sport": "basketball_nba",
+      "sport_label": "NBA",
+      "commence_time": "2026-12-02T00:10:00Z",
+      "home_team": "Philadelphia 76ers",
+      "away_team": "Memphis Grizzlies",
+      "home_odds": -198,
+      "away_odds": 169,
+      "spread": {
+        "point": -5.5,
+        "price": -106
+      },
+      "total": {
+        "line": 228.5,
+        "over": -106,
+        "under": -114
+      },
+      "model_home_prob": 0.3619,
+      "model_away_prob": 0.6381,
+      "model_home_prob_shrunk": 0.5574,
+      "model_away_prob_shrunk": 0.4426,
+      "home_no_vig_prob": 0.6412,
+      "away_no_vig_prob": 0.3588,
+      "home_edge": -0.0838,
+      "away_edge": 0.0838,
+      "home_ev": -0.161,
+      "away_ev": 0.1905,
+      "home_kelly": 0.0,
+      "away_kelly": 0.0282,
+      "best_bet": {
+        "side": "away",
+        "team": "Memphis Grizzlies",
+        "odds": 169,
+        "edge": 0.0838,
+        "ev": 0.1905,
+        "strength": "moderate"
+      },
+      "justification": "Memphis Grizzlies's avg point differential is -2.6 vs Philadelphia 76ers's -9.8 over the last 10 games. Philadelphia 76ers have a 1-day rest edge over Memphis Grizzlies. Model prices Memphis Grizzlies at 63.8% \u2014 a +8.4% edge over the market line."
+    },
+    {
+      "id": "9624072633d6831ccec878409de3e7f8",
+      "sport": "basketball_nba",
+      "sport_label": "NBA",
+      "commence_time": "2026-12-02T00:40:00Z",
+      "home_team": "Miami Heat",
+      "away_team": "Atlanta Hawks",
+      "home_odds": -130,
+      "away_odds": 120,
+      "spread": {
+        "point": -2.5,
+        "price": -112
+      },
+      "total": {
+        "line": 235.5,
+        "over": -114,
+        "under": -106
+      },
+      "model_home_prob": 0.533,
+      "model_away_prob": 0.467,
+      "model_home_prob_shrunk": 0.5479,
+      "model_away_prob_shrunk": 0.4521,
+      "home_no_vig_prob": 0.5543,
+      "away_no_vig_prob": 0.4457,
+      "home_edge": -0.0064,
+      "away_edge": 0.0064,
+      "home_ev": -0.0307,
+      "away_ev": -0.0053,
+      "home_kelly": 0.0,
+      "away_kelly": 0.0,
+      "best_bet": null
+    },
+    {
+      "id": "0afc051c7af2551d2155356da71536b6",
+      "sport": "basketball_nba",
+      "sport_label": "NBA",
+      "commence_time": "2026-12-02T01:10:00Z",
+      "home_team": "Chicago Bulls",
+      "away_team": "New York Knicks",
+      "home_odds": 247,
+      "away_odds": -300,
+      "spread": {
+        "point": 7.5,
+        "price": -106
+      },
+      "total": {
+        "line": 220.5,
+        "over": -114,
+        "under": -106
+      },
+      "model_home_prob": 0.6599,
+      "model_away_prob": 0.3401,
+      "model_home_prob_shrunk": 0.3923,
+      "model_away_prob_shrunk": 0.6077,
+      "home_no_vig_prob": 0.2776,
+      "away_no_vig_prob": 0.7224,
+      "home_edge": 0.1147,
+      "away_edge": -0.1147,
+      "home_ev": 0.3612,
+      "away_ev": -0.1897,
+      "home_kelly": 0.0366,
+      "away_kelly": 0.0,
+      "best_bet": {
+        "side": "home",
+        "team": "Chicago Bulls",
+        "odds": 247,
+        "edge": 0.1147,
+        "ev": 0.3612,
+        "strength": "moderate"
+      },
+      "justification": "Chicago Bulls's avg point differential is +4.7 vs New York Knicks's +0.6 over the last 10 games. Chicago Bulls have a 1-day rest edge over New York Knicks. Model prices Chicago Bulls at 66.0% \u2014 a +11.5% edge over the market line."
+    },
+    {
+      "id": "2dbdfa1ac3e7b7800f68b2f5467dfe76",
+      "sport": "basketball_nba",
+      "sport_label": "NBA",
+      "commence_time": "2026-12-02T02:10:00Z",
+      "home_team": "Phoenix Suns",
+      "away_team": "Los Angeles Clippers",
+      "home_odds": -225,
+      "away_odds": 193,
+      "spread": {
+        "point": -5.5,
+        "price": -114
+      },
+      "total": {
+        "line": 221.5,
+        "over": -110,
+        "under": -110
+      },
+      "model_home_prob": 0.5674,
+      "model_away_prob": 0.4326,
+      "model_home_prob_shrunk": 0.6391,
+      "model_away_prob_shrunk": 0.3609,
+      "home_no_vig_prob": 0.6698,
+      "away_no_vig_prob": 0.3302,
+      "home_edge": -0.0307,
+      "away_edge": 0.0307,
+      "home_ev": -0.0769,
+      "away_ev": 0.0575,
+      "home_kelly": 0.0,
+      "away_kelly": 0.0074,
+      "best_bet": null
+    },
+    {
+      "id": "91ed2dba95756398ec7febd3bf857aab",
+      "sport": "basketball_nba",
+      "sport_label": "NBA",
+      "commence_time": "2026-12-02T03:10:00Z",
+      "home_team": "Golden State Warriors",
+      "away_team": "Utah Jazz",
+      "home_odds": -170,
+      "away_odds": 148,
+      "spread": {
+        "point": -4.5,
+        "price": -105
+      },
+      "total": {
+        "line": 215.5,
+        "over": -114,
+        "under": -106
+      },
+      "model_home_prob": 0.7285,
+      "model_away_prob": 0.2715,
+      "model_home_prob_shrunk": 0.6453,
+      "model_away_prob_shrunk": 0.3547,
+      "home_no_vig_prob": 0.6096,
+      "away_no_vig_prob": 0.3904,
+      "home_edge": 0.0357,
+      "away_edge": -0.0357,
+      "home_ev": 0.0248,
+      "away_ev": -0.1203,
+      "home_kelly": 0.0106,
+      "away_kelly": 0.0,
+      "best_bet": null
+    },
+    {
+      "id": "88fb69b40d4a7179985fb13ef4952d2e",
+      "sport": "basketball_nba",
+      "sport_label": "NBA",
+      "commence_time": "2026-12-02T04:10:00Z",
+      "home_team": "Portland Trail Blazers",
+      "away_team": "Minnesota Timberwolves",
+      "home_odds": -141,
+      "away_odds": 120,
+      "spread": {
+        "point": -3.5,
+        "price": -110
+      },
+      "total": {
+        "line": 219.5,
+        "over": -110,
+        "under": -110
+      },
+      "model_home_prob": 0.4528,
+      "model_away_prob": 0.5472,
+      "model_home_prob_shrunk": 0.5298,
+      "model_away_prob_shrunk": 0.4702,
+      "home_no_vig_prob": 0.5628,
+      "away_no_vig_prob": 0.4372,
+      "home_edge": -0.033,
+      "away_edge": 0.033,
+      "home_ev": -0.0945,
+      "away_ev": 0.0345,
+      "home_kelly": 0.0,
+      "away_kelly": 0.0072,
+      "best_bet": null
+    }
+  ]
+}
