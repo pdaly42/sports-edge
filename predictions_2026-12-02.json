@@ -1,0 +1,367 @@
+{
+  "generated_at": "2026-12-02T11:31:42.794581+00:00",
+  "date": "2026-12-02",
+  "odds_available": true,
+  "games": [
+    {
+      "id": "553f927b33101f213f02080af0b0aa8f",
+      "sport": "basketball_nba",
+      "sport_label": "NBA",
+      "commence_time": "2026-12-03T00:10:00Z",
+      "home_team": "Philadelphia 76ers",
+      "away_team": "Denver Nuggets",
+      "home_odds": 194,
+      "away_odds": -224,
+      "spread": {
+        "point": 5.5,
+        "price": -106
+      },
+      "total": {
+        "line": 226.5,
+        "over": -110,
+        "under": -110
+      },
+      "model_home_prob": 0.3583,
+      "model_away_prob": 0.6417,
+      "model_home_prob_shrunk": 0.3383,
+      "model_away_prob_shrunk": 0.6617,
+      "home_no_vig_prob": 0.3298,
+      "away_no_vig_prob": 0.6702,
+      "home_edge": 0.0086,
+      "away_edge": -0.0086,
+      "home_ev": -0.0054,
+      "away_ev": -0.0429,
+      "home_kelly": 0.0,
+      "away_kelly": 0.0,
+      "best_bet": null
+    },
+    {
+      "id": "3b94066b7b4f0aebb4edf86db90eedfe",
+      "sport": "basketball_nba",
+      "sport_label": "NBA",
+      "commence_time": "2026-12-03T00:10:00Z",
+      "home_team": "Detroit Pistons",
+      "away_team": "Memphis Grizzlies",
+      "home_odds": -263,
+      "away_odds": 225,
+      "spread": {
+        "point": -7.5,
+        "price": -114
+      },
+      "total": {
+        "line": 216.5,
+        "over": -110,
+        "under": -110
+      },
+      "model_home_prob": 0.6928,
+      "model_away_prob": 0.3072,
+      "model_home_prob_shrunk": 0.6992,
+      "model_away_prob_shrunk": 0.3008,
+      "home_no_vig_prob": 0.7019,
+      "away_no_vig_prob": 0.2981,
+      "home_edge": -0.0027,
+      "away_edge": 0.0027,
+      "home_ev": -0.035,
+      "away_ev": -0.0223,
+      "home_kelly": 0.0,
+      "away_kelly": 0.0,
+      "best_bet": null
+    },
+    {
+      "id": "5facc89070f97fbf6de9a946d1560265",
+      "sport": "basketball_nba",
+      "sport_label": "NBA",
+      "commence_time": "2026-12-03T00:40:00Z",
+      "home_team": "Boston Celtics",
+      "away_team": "Charlotte Hornets",
+      "home_odds": -590,
+      "away_odds": 448,
+      "spread": {
+        "point": -12.5,
+        "price": -105
+      },
+      "total": {
+        "line": 206.5,
+        "over": -110,
+        "under": -110
+      },
+      "model_home_prob": 0.7704,
+      "model_away_prob": 0.2296,
+      "model_home_prob_shrunk": 0.808,
+      "model_away_prob_shrunk": 0.192,
+      "home_no_vig_prob": 0.8241,
+      "away_no_vig_prob": 0.1759,
+      "home_edge": -0.0161,
+      "away_edge": 0.0161,
+      "home_ev": -0.055,
+      "away_ev": 0.0521,
+      "home_kelly": 0.0,
+      "away_kelly": 0.0029,
+      "best_bet": null
+    },
+    {
+      "id": "d89cd439ff435e1db83d44923cf86a8b",
+      "sport": "basketball_nba",
+      "sport_label": "NBA",
+      "commence_time": "2026-12-03T01:10:00Z",
+      "home_team": "Atlanta Hawks",
+      "away_team": "Indiana Pacers",
+      "home_odds": -230,
+      "away_odds": 196,
+      "spread": {
+        "point": -6.5,
+        "price": -110
+      },
+      "total": {
+        "line": 229.5,
+        "over": -114,
+        "under": -106
+      },
+      "model_home_prob": 0.4767,
+      "model_away_prob": 0.5233,
+      "model_home_prob_shrunk": 0.6145,
+      "model_away_prob_shrunk": 0.3855,
+      "home_no_vig_prob": 0.6735,
+      "away_no_vig_prob": 0.3265,
+      "home_edge": -0.059,
+      "away_edge": 0.059,
+      "home_ev": -0.1184,
+      "away_ev": 0.1411,
+      "home_kelly": 0.0,
+      "away_kelly": 0.018,
+      "best_bet": null
+    },
+    {
+      "id": "08eea00093454e2dd82966653810392e",
+      "sport": "basketball_nba",
+      "sport_label": "NBA",
+      "commence_time": "2026-12-03T01:10:00Z",
+      "home_team": "Oklahoma City Thunder",
+      "away_team": "Brooklyn Nets",
+      "home_odds": -590,
+      "away_odds": 455,
+      "spread": {
+        "point": -11.5,
+        "price": -114
+      },
+      "total": {
+        "line": 221.5,
+        "over": -110,
+        "under": -110
+      },
+      "model_home_prob": 0.6942,
+      "model_away_prob": 0.3058,
+      "model_home_prob_shrunk": 0.7864,
+      "model_away_prob_shrunk": 0.2136,
+      "home_no_vig_prob": 0.826,
+      "away_no_vig_prob": 0.174,
+      "home_edge": -0.0395,
+      "away_edge": 0.0395,
+      "home_ev": -0.0803,
+      "away_ev": 0.1853,
+      "home_kelly": 0.0,
+      "away_kelly": 0.0102,
+      "best_bet": null
+    },
+    {
+      "id": "f329f72e7960849140f1eff6f520faec",
+      "sport": "basketball_nba",
+      "sport_label": "NBA",
+      "commence_time": "2026-12-03T01:10:00Z",
+      "home_team": "Dallas Mavericks",
+      "away_team": "Orlando Magic",
+      "home_odds": -116,
+      "away_odds": -101,
+      "spread": {
+        "point": -1.5,
+        "price": -106
+      },
+      "total": {
+        "line": 219.5,
+        "over": -104,
+        "under": -118
+      },
+      "model_home_prob": 0.4427,
+      "model_away_prob": 0.5573,
+      "model_home_prob_shrunk": 0.4944,
+      "model_away_prob_shrunk": 0.5056,
+      "home_no_vig_prob": 0.5166,
+      "away_no_vig_prob": 0.4834,
+      "home_edge": -0.0222,
+      "away_edge": 0.0222,
+      "home_ev": -0.0793,
+      "away_ev": 0.0061,
+      "home_kelly": 0.0,
+      "away_kelly": 0.0015,
+      "best_bet": null
+    },
+    {
+      "id": "f2b7cc0c36071ee24feaa580d5eb84d5",
+      "sport": "basketball_nba",
+      "sport_label": "NBA",
+      "commence_time": "2026-12-03T01:10:00Z",
+      "home_team": "New Orleans Pelicans",
+      "away_team": "Los Angeles Lakers",
+      "home_odds": 320,
+      "away_odds": -378,
+      "spread": {
+        "point": 9.5,
+        "price": -110
+      },
+      "total": {
+        "line": 229.5,
+        "over": -110,
+        "under": -110
+      },
+      "model_home_prob": 0.4073,
+      "model_away_prob": 0.5927,
+      "model_home_prob_shrunk": 0.2842,
+      "model_away_prob_shrunk": 0.7158,
+      "home_no_vig_prob": 0.2314,
+      "away_no_vig_prob": 0.7686,
+      "home_edge": 0.0528,
+      "away_edge": -0.0528,
+      "home_ev": 0.1935,
+      "away_ev": -0.0948,
+      "home_kelly": 0.0151,
+      "away_kelly": 0.0,
+      "best_bet": null
+    },
+    {
+      "id": "4e780cd917acc3de4a557ee4e415de25",
+      "sport": "basketball_nba",
+      "sport_label": "NBA",
+      "commence_time": "2026-12-03T01:10:00Z",
+      "home_team": "Milwaukee Bucks",
+      "away_team": "New York Knicks",
+      "home_odds": 260,
+      "away_odds": -310,
+      "spread": {
+        "point": 8.5,
+        "price": -114
+      },
+      "total": {
+        "line": 219.5,
+        "over": -110,
+        "under": -110
+      },
+      "model_home_prob": 0.4698,
+      "model_away_prob": 0.5302,
+      "model_home_prob_shrunk": 0.329,
+      "model_away_prob_shrunk": 0.671,
+      "home_no_vig_prob": 0.2687,
+      "away_no_vig_prob": 0.7313,
+      "home_edge": 0.0603,
+      "away_edge": -0.0603,
+      "home_ev": 0.1844,
+      "away_ev": -0.1126,
+      "home_kelly": 0.0177,
+      "away_kelly": 0.0,
+      "best_bet": null
+    },
+    {
+      "id": "f25c768a00d5a173b1e5e22a7176427c",
+      "sport": "basketball_nba",
+      "sport_label": "NBA",
+      "commence_time": "2026-12-03T01:10:00Z",
+      "home_team": "San Antonio Spurs",
+      "away_team": "Toronto Raptors",
+      "home_odds": -600,
+      "away_odds": 480,
+      "spread": {
+        "point": -12.5,
+        "price": -115
+      },
+      "total": {
+        "line": 216.5,
+        "over": -105,
+        "under": -115
+      },
+      "model_home_prob": 0.6283,
+      "model_away_prob": 0.3717,
+      "model_home_prob_shrunk": 0.7713,
+      "model_away_prob_shrunk": 0.2287,
+      "home_no_vig_prob": 0.8325,
+      "away_no_vig_prob": 0.1675,
+      "home_edge": -0.0613,
+      "away_edge": 0.0613,
+      "home_ev": -0.1002,
+      "away_ev": 0.3267,
+      "home_kelly": 0.0,
+      "away_kelly": 0.017,
+      "best_bet": null
+    },
+    {
+      "id": "be2d10da3652e53c2cbb8a42c29a9e3e",
+      "sport": "basketball_nba",
+      "sport_label": "NBA",
+      "commence_time": "2026-12-03T02:10:00Z",
+      "home_team": "Phoenix Suns",
+      "away_team": "Sacramento Kings",
+      "home_odds": -408,
+      "away_odds": 350,
+      "spread": {
+        "point": -10.5,
+        "price": -110
+      },
+      "total": {
+        "line": 224.5,
+        "over": -110,
+        "under": -110
+      },
+      "model_home_prob": 0.543,
+      "model_away_prob": 0.457,
+      "model_home_prob_shrunk": 0.7112,
+      "model_away_prob_shrunk": 0.2888,
+      "home_no_vig_prob": 0.7833,
+      "away_no_vig_prob": 0.2167,
+      "home_edge": -0.0721,
+      "away_edge": 0.0721,
+      "home_ev": -0.1145,
+      "away_ev": 0.2996,
+      "home_kelly": 0.0,
+      "away_kelly": 0.0214,
+      "best_bet": null
+    },
+    {
+      "id": "5766d2e354a9bec31d848846edcf899e",
+      "sport": "basketball_nba",
+      "sport_label": "NBA",
+      "commence_time": "2026-12-03T03:40:00Z",
+      "home_team": "Los Angeles Clippers",
+      "away_team": "Minnesota Timberwolves",
+      "home_odds": 168,
+      "away_odds": -200,
+      "spread": {
+        "point": 4.5,
+        "price": -105
+      },
+      "total": {
+        "line": 216.5,
+        "over": -112,
+        "under": -108
+      },
+      "model_home_prob": 0.6794,
+      "model_away_prob": 0.3206,
+      "model_home_prob_shrunk": 0.455,
+      "model_away_prob_shrunk": 0.545,
+      "home_no_vig_prob": 0.3589,
+      "away_no_vig_prob": 0.6411,
+      "home_edge": 0.0962,
+      "away_edge": -0.0962,
+      "home_ev": 0.2194,
+      "away_ev": -0.1825,
+      "home_kelly": 0.0327,
+      "away_kelly": 0.0,
+      "best_bet": {
+        "side": "home",
+        "team": "Los Angeles Clippers",
+        "odds": 168,
+        "edge": 0.0962,
+        "ev": 0.2194,
+        "strength": "moderate"
+      },
+      "justification": "Los Angeles Clippers's avg point differential is +5.1 vs Minnesota Timberwolves's +4.2 over the last 10 games. Minnesota Timberwolves have a 1-day rest edge over Los Angeles Clippers. Model prices Los Angeles Clippers at 67.9% \u2014 a +9.6% edge over the market line."
+    }
+  ]
+}
