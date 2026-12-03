@@ -1,0 +1,182 @@
+{
+  "generated_at": "2026-12-03T15:31:16.783209+00:00",
+  "date": "2026-12-03",
+  "odds_available": true,
+  "games": [
+    {
+      "id": "8710b631f69438db26a552b01d05929e",
+      "sport": "basketball_nba",
+      "sport_label": "NBA",
+      "commence_time": "2026-12-04T00:40:00Z",
+      "home_team": "Miami Heat",
+      "away_team": "Washington Wizards",
+      "home_odds": -450,
+      "away_odds": 360,
+      "spread": {
+        "point": -10.5,
+        "price": -105
+      },
+      "total": {
+        "line": 231.5,
+        "over": -108,
+        "under": -112
+      },
+      "model_home_prob": 0.4566,
+      "model_away_prob": 0.5434,
+      "model_home_prob_shrunk": 0.69,
+      "model_away_prob_shrunk": 0.31,
+      "home_no_vig_prob": 0.7901,
+      "away_no_vig_prob": 0.2099,
+      "home_edge": -0.1,
+      "away_edge": 0.1,
+      "home_ev": -0.1566,
+      "away_ev": 0.4258,
+      "home_kelly": 0.0,
+      "away_kelly": 0.0296,
+      "best_bet": {
+        "side": "away",
+        "team": "Washington Wizards",
+        "odds": 360,
+        "edge": 0.1,
+        "ev": 0.4258,
+        "strength": "moderate"
+      },
+      "justification": "Washington Wizards's avg point differential is -17.3 vs Miami Heat's +0.7 over the last 10 games. Miami Heat have a 1-day rest edge over Washington Wizards. Model prices Washington Wizards at 54.3% \u2014 a +10.0% edge over the market line."
+    },
+    {
+      "id": "3501807d08043d51846c1b0560635af4",
+      "sport": "basketball_nba",
+      "sport_label": "NBA",
+      "commence_time": "2026-12-04T01:10:00Z",
+      "home_team": "Chicago Bulls",
+      "away_team": "Cleveland Cavaliers",
+      "home_odds": 136,
+      "away_odds": -160,
+      "spread": {
+        "point": 3.5,
+        "price": -108
+      },
+      "total": {
+        "line": 237.5,
+        "over": -106,
+        "under": -114
+      },
+      "model_home_prob": 0.5313,
+      "model_away_prob": 0.4687,
+      "model_home_prob_shrunk": 0.4448,
+      "model_away_prob_shrunk": 0.5552,
+      "home_no_vig_prob": 0.4078,
+      "away_no_vig_prob": 0.5922,
+      "home_edge": 0.0371,
+      "away_edge": -0.0371,
+      "home_ev": 0.0498,
+      "away_ev": -0.0979,
+      "home_kelly": 0.0092,
+      "away_kelly": 0.0,
+      "best_bet": null
+    },
+    {
+      "id": "c2d0bca6e7481862bbe33b6af92850ed",
+      "sport": "basketball_nba",
+      "sport_label": "NBA",
+      "commence_time": "2026-12-04T03:10:00Z",
+      "home_team": "Portland Trail Blazers",
+      "away_team": "Utah Jazz",
+      "home_odds": -400,
+      "away_odds": 320,
+      "spread": {
+        "point": -10.5,
+        "price": -110
+      },
+      "total": {
+        "line": 224.5,
+        "over": -110,
+        "under": -110
+      },
+      "model_home_prob": 0.7969,
+      "model_away_prob": 0.2031,
+      "model_home_prob_shrunk": 0.7785,
+      "model_away_prob_shrunk": 0.2215,
+      "home_no_vig_prob": 0.7706,
+      "away_no_vig_prob": 0.2294,
+      "home_edge": 0.0079,
+      "away_edge": -0.0079,
+      "home_ev": -0.0269,
+      "away_ev": -0.0698,
+      "home_kelly": 0.0,
+      "away_kelly": 0.0,
+      "best_bet": null
+    },
+    {
+      "id": "06e52a676b516186989e3b181a37c8a7",
+      "sport": "americanfootball_nfl",
+      "sport_label": "NFL",
+      "commence_time": "2026-12-04T01:15:00Z",
+      "home_team": "Los Angeles Rams",
+      "away_team": "Kansas City Chiefs",
+      "home_odds": -102,
+      "away_odds": -115,
+      "spread": {
+        "point": 1.5,
+        "price": -116
+      },
+      "total": {
+        "line": 43.5,
+        "over": -102,
+        "under": -118
+      },
+      "model_home_prob": 0.6553,
+      "model_away_prob": 0.3447,
+      "model_home_prob_shrunk": 0.5365,
+      "model_away_prob_shrunk": 0.4635,
+      "home_no_vig_prob": 0.4856,
+      "away_no_vig_prob": 0.5144,
+      "home_edge": 0.0509,
+      "away_edge": -0.0509,
+      "home_ev": 0.0625,
+      "away_ev": -0.1335,
+      "home_kelly": 0.0159,
+      "away_kelly": 0.0,
+      "best_bet": null,
+      "spread_analysis": {
+        "line": 1.5,
+        "odds": -116,
+        "model_p_home_covers": 0.5803,
+        "model_p_away_covers": 0.4197,
+        "home_edge": 0.0803,
+        "away_edge": -0.0803,
+        "home_ev": 0.0806,
+        "away_ev": -0.2185,
+        "best_ats_bet": {
+          "side": "home",
+          "team": "Los Angeles Rams",
+          "line": 1.5,
+          "odds": -116,
+          "edge": 0.0803,
+          "ev": 0.0806,
+          "strength": "strong"
+        }
+      },
+      "home_injury_score": 0.2,
+      "away_injury_score": 1.2682,
+      "home_qb_injury_impact": 0,
+      "away_qb_injury_impact": 0,
+      "model_predicted_total": 47.6,
+      "totals": {
+        "market_line": 43.5,
+        "predicted_total": 47.6,
+        "p_over": 0.613,
+        "p_under": 0.387,
+        "market_over_nv": 0.4826,
+        "market_under_nv": 0.5174,
+        "over_edge": 0.1304,
+        "under_edge": -0.1304,
+        "over_ev": 0.214,
+        "under_ev": -0.2851,
+        "best_ou_bet": null,
+        "picks_disabled": true,
+        "disabled_reason": "totals model MAE = 17.7 pts (Oct 17 audit); 2-11 lifetime. Disabled pending model rebuild \u2014 see predict_today.py comments."
+      }
+    }
+  ]
+}
