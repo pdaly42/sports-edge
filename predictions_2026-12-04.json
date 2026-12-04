@@ -1,0 +1,230 @@
+{
+  "generated_at": "2026-12-04T21:19:24.239387+00:00",
+  "date": "2026-12-04",
+  "odds_available": true,
+  "games": [
+    {
+      "id": "9a5909940102f54ed4492ad19236373b",
+      "sport": "basketball_nba",
+      "sport_label": "NBA",
+      "commence_time": "2026-12-05T00:10:00Z",
+      "home_team": "Atlanta Hawks",
+      "away_team": "Philadelphia 76ers",
+      "home_odds": -106,
+      "away_odds": -110,
+      "spread": {
+        "point": 1.5,
+        "price": -119
+      },
+      "total": {
+        "line": 226.5,
+        "over": -113,
+        "under": -107
+      },
+      "model_home_prob": 0.7627,
+      "model_away_prob": 0.2373,
+      "model_home_prob_shrunk": 0.5757,
+      "model_away_prob_shrunk": 0.4243,
+      "home_no_vig_prob": 0.4955,
+      "away_no_vig_prob": 0.5045,
+      "home_edge": 0.0801,
+      "away_edge": -0.0801,
+      "home_ev": 0.1188,
+      "away_ev": -0.19,
+      "home_kelly": 0.0315,
+      "away_kelly": 0.0,
+      "best_bet": {
+        "side": "home",
+        "team": "Atlanta Hawks",
+        "odds": -106,
+        "edge": 0.0801,
+        "ev": 0.1188,
+        "strength": "moderate"
+      },
+      "justification": "Atlanta Hawks's avg point differential is +2.0 vs Philadelphia 76ers's -9.8 over the last 10 games. Atlanta Hawks have a 1-day rest edge over Philadelphia 76ers. Model prices Atlanta Hawks at 76.3% \u2014 a +8.0% edge over the market line."
+    },
+    {
+      "id": "efc7c7c4a8de1f77ebb8ecd5d7282038",
+      "sport": "basketball_nba",
+      "sport_label": "NBA",
+      "commence_time": "2026-12-05T02:40:00Z",
+      "home_team": "Dallas Mavericks",
+      "away_team": "San Antonio Spurs",
+      "home_odds": 270,
+      "away_odds": -325,
+      "spread": {
+        "point": 8.5,
+        "price": -108
+      },
+      "total": {
+        "line": 224.5,
+        "over": -110,
+        "under": -110
+      },
+      "model_home_prob": 0.6008,
+      "model_away_prob": 0.3992,
+      "model_home_prob_shrunk": 0.363,
+      "model_away_prob_shrunk": 0.637,
+      "home_no_vig_prob": 0.2611,
+      "away_no_vig_prob": 0.7389,
+      "home_edge": 0.1019,
+      "away_edge": -0.1019,
+      "home_ev": 0.3432,
+      "away_ev": -0.167,
+      "home_kelly": 0.0318,
+      "away_kelly": 0.0,
+      "best_bet": {
+        "side": "home",
+        "team": "Dallas Mavericks",
+        "odds": 270,
+        "edge": 0.1019,
+        "ev": 0.3432,
+        "strength": "moderate"
+      },
+      "justification": "Dallas Mavericks's avg point differential is -6.0 vs San Antonio Spurs's -9.7 over the last 10 games. Dallas Mavericks have a 1-day rest edge over San Antonio Spurs. Model prices Dallas Mavericks at 60.1% \u2014 a +10.2% edge over the market line."
+    },
+    {
+      "id": "b1917ee07022b77bfd3b3d8be9123f28",
+      "sport": "americanfootball_ncaaf",
+      "sport_label": "CFB",
+      "commence_time": "2026-12-04T23:00:00Z",
+      "home_team": "Liberty Flames",
+      "away_team": "Jacksonville State Gamecocks",
+      "home_odds": -500,
+      "away_odds": 390,
+      "spread": {
+        "point": -11.5,
+        "price": -110
+      },
+      "total": {
+        "line": 50.5,
+        "over": -115,
+        "under": -105
+      },
+      "model_home_prob": 0.7885,
+      "model_away_prob": 0.2115,
+      "model_home_prob_shrunk": 0.7988,
+      "model_away_prob_shrunk": 0.2012,
+      "home_no_vig_prob": 0.8033,
+      "away_no_vig_prob": 0.1967,
+      "home_edge": -0.0044,
+      "away_edge": 0.0044,
+      "home_ev": -0.0414,
+      "away_ev": -0.0143,
+      "home_kelly": 0.0,
+      "away_kelly": 0.0,
+      "best_bet": null,
+      "spread_analysis": {
+        "line": -11.5,
+        "odds": -110,
+        "model_p_home_covers": 0.5558,
+        "model_p_away_covers": 0.4442,
+        "home_edge": 0.0558,
+        "away_edge": -0.0558,
+        "home_ev": 0.0611,
+        "away_ev": -0.152,
+        "best_ats_bet": {
+          "side": "home",
+          "team": "Liberty Flames",
+          "line": -11.5,
+          "odds": -110,
+          "edge": 0.0558,
+          "ev": 0.0611,
+          "strength": "moderate"
+        }
+      },
+      "home_ranked": true,
+      "away_ranked": false
+    },
+    {
+      "id": "a91ec7ebf1a48ebc073c185bcc4feff5",
+      "sport": "americanfootball_ncaaf",
+      "sport_label": "CFB",
+      "commence_time": "2026-12-05T01:00:00Z",
+      "home_team": "Boise State Broncos",
+      "away_team": "San Diego State Aztecs",
+      "home_odds": -780,
+      "away_odds": 600,
+      "spread": {
+        "point": -17.5,
+        "price": -106
+      },
+      "total": {
+        "line": 57.5,
+        "over": -110,
+        "under": -110
+      },
+      "model_home_prob": 0.7855,
+      "model_away_prob": 0.2145,
+      "model_home_prob_shrunk": 0.8385,
+      "model_away_prob_shrunk": 0.1615,
+      "home_no_vig_prob": 0.8612,
+      "away_no_vig_prob": 0.1388,
+      "home_edge": -0.0227,
+      "away_edge": 0.0227,
+      "home_ev": -0.054,
+      "away_ev": 0.1306,
+      "home_kelly": 0.0,
+      "away_kelly": 0.0054,
+      "best_bet": null,
+      "spread_analysis": {
+        "line": -17.5,
+        "odds": -106,
+        "model_p_home_covers": 0.4712,
+        "model_p_away_covers": 0.5288,
+        "home_edge": -0.0288,
+        "away_edge": 0.0288,
+        "home_ev": -0.0843,
+        "away_ev": 0.0277,
+        "best_ats_bet": null
+      },
+      "home_ranked": true,
+      "away_ranked": false
+    },
+    {
+      "id": "f88bd531ffad85e814601239984360c9",
+      "sport": "americanfootball_ncaaf",
+      "sport_label": "CFB",
+      "commence_time": "2026-12-05T01:00:00Z",
+      "home_team": "Utah Utes",
+      "away_team": "Texas Tech Red Raiders",
+      "home_odds": -115,
+      "away_odds": 100,
+      "spread": {
+        "point": -1.5,
+        "price": -105
+      },
+      "total": {
+        "line": 62.5,
+        "over": -108,
+        "under": -112
+      },
+      "model_home_prob": 0.6714,
+      "model_away_prob": 0.3286,
+      "model_home_prob_shrunk": 0.5632,
+      "model_away_prob_shrunk": 0.4368,
+      "home_no_vig_prob": 0.5169,
+      "away_no_vig_prob": 0.4831,
+      "home_edge": 0.0464,
+      "away_edge": -0.0464,
+      "home_ev": 0.053,
+      "away_ev": -0.1264,
+      "home_kelly": 0.0152,
+      "away_kelly": 0.0,
+      "best_bet": null,
+      "spread_analysis": {
+        "line": -1.5,
+        "odds": -105,
+        "model_p_home_covers": 0.5272,
+        "model_p_away_covers": 0.4728,
+        "home_edge": 0.0272,
+        "away_edge": -0.0272,
+        "home_ev": 0.0293,
+        "away_ev": -0.0769,
+        "best_ats_bet": null
+      },
+      "home_ranked": true,
+      "away_ranked": true
+    }
+  ]
+}

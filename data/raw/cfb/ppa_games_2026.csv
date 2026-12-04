@@ -6,8 +6,8 @@ season,week,team,opponent,cfb_off_epa_per_play,cfb_off_pass_epa,cfb_off_rush_epa
 2026,1,Arizona,Northern Arizona,0.16,0.23,0.18,0.0
 2026,1,Arizona State,Morgan State,0.65,0.87,0.43,0.0
 2026,1,Arkansas,North Alabama,0.09,0.49,-0.16,0.0
-2026,1,Arkansas State,Memphis,0.09,0.17,0.21,0.22
 2026,1,Arkansas State,Memphis,0.09,0.17,0.21,0.43
+2026,1,Arkansas State,Memphis,0.09,0.17,0.21,0.22
 2026,1,Army,Bryant,0.69,-0.03,0.85,0.0
 2026,1,Auburn,Baylor,-0.04,0.01,-0.14,-0.01
 2026,1,Ball State,Ohio State,-0.33,-0.36,-0.27,0.61
@@ -28,34 +28,34 @@ season,week,team,opponent,cfb_off_epa_per_play,cfb_off_pass_epa,cfb_off_rush_epa
 2026,1,Delaware,Merrimack,0.35,0.52,0.27,0.0
 2026,1,Duke,Tulane,-0.13,-0.3,0.06,-0.13
 2026,1,East Carolina,Alabama,-0.2,-0.04,-0.38,0.24
-2026,1,Eastern Michigan,San José State,-0.17,-0.11,0.0,0.21
-2026,1,Eastern Michigan,San José State,-0.17,-0.11,0.0,0.07
-2026,1,Eastern Michigan,Sacramento State,0.06,0.28,-0.23,0.25
 2026,1,Eastern Michigan,Sacramento State,0.06,0.28,-0.23,-0.12
+2026,1,Eastern Michigan,Sacramento State,0.06,0.28,-0.23,0.25
+2026,1,Eastern Michigan,San José State,-0.17,-0.11,0.0,0.07
+2026,1,Eastern Michigan,San José State,-0.17,-0.11,0.0,0.21
 2026,1,Florida,Florida Atlantic,0.61,0.88,0.45,-0.01
 2026,1,Florida Atlantic,Florida,-0.01,0.01,-0.05,0.61
 2026,1,Florida International,South Florida,-0.12,0.01,-0.37,-0.06
-2026,1,Florida State,SMU,0.14,0.25,0.07,0.36
 2026,1,Florida State,New Mexico State,0.27,0.38,0.33,0.37
 2026,1,Florida State,New Mexico State,0.27,0.38,0.33,0.11
+2026,1,Florida State,SMU,0.14,0.25,0.07,0.36
 2026,1,Fresno State,USC,-0.35,-0.08,-0.28,0.34
 2026,1,Fresno State,USC,-0.35,-0.08,-0.28,0.23
 2026,1,Georgia,Tennessee State,0.73,0.76,0.69,0.0
 2026,1,Georgia Southern,Charleston Southern,0.18,0.35,-0.08,0.0
 2026,1,Georgia State,North Carolina A&T,0.51,0.51,0.5,0.0
 2026,1,Georgia Tech,Colorado,0.07,0.43,-0.26,0.05
-2026,1,Hawai'i,UNLV,-0.08,-0.07,0.12,0.07
 2026,1,Hawai'i,UNLV,-0.08,-0.07,0.12,0.02
-2026,1,Hawai'i,Stanford,0.05,0.14,-0.08,0.01
+2026,1,Hawai'i,UNLV,-0.08,-0.07,0.12,0.07
 2026,1,Hawai'i,Stanford,0.05,0.14,-0.08,0.31
+2026,1,Hawai'i,Stanford,0.05,0.14,-0.08,0.01
 2026,1,Houston,Oregon State,0.28,0.41,0.14,0.06
 2026,1,Illinois,UAB,0.46,0.89,0.11,0.14
 2026,1,Indiana,North Texas,0.65,1.64,0.13,0.05
 2026,1,Iowa,Northern Illinois,0.03,0.04,0.18,-0.42
 2026,1,Iowa State,Southeast Missouri State,0.24,0.39,0.18,0.0
+2026,1,Jacksonville State,Eastern Kentucky,0.53,1.05,0.23,0.0
 2026,1,Jacksonville State,North Dakota State,-0.38,-0.43,-0.31,0.16
 2026,1,Jacksonville State,North Dakota State,-0.38,-0.43,-0.31,0.26
-2026,1,Jacksonville State,Eastern Kentucky,0.53,1.05,0.23,0.0
 2026,1,James Madison,Liberty,0.28,0.39,0.21,-0.02
 2026,1,Kansas,Long Island University,0.55,1.09,0.32,0.0
 2026,1,Kansas State,Nicholls,0.55,0.81,0.39,0.0
@@ -70,11 +70,11 @@ season,week,team,opponent,cfb_off_epa_per_play,cfb_off_pass_epa,cfb_off_rush_epa
 2026,1,Marshall,Penn State,-0.37,0.07,-0.73,0.42
 2026,1,Maryland,Hampton,0.48,0.44,0.54,0.0
 2026,1,Massachusetts,Rutgers,0.33,0.65,0.17,-0.02
-2026,1,Memphis,UNLV,0.22,0.41,0.06,0.07
-2026,1,Memphis,UNLV,0.22,0.41,0.06,0.02
 2026,1,Memphis,Arkansas State,0.43,0.96,0.38,0.09
-2026,1,Miami,Stanford,0.46,1.1,-0.03,0.01
+2026,1,Memphis,UNLV,0.22,0.41,0.06,0.02
+2026,1,Memphis,UNLV,0.22,0.41,0.06,0.07
 2026,1,Miami,Stanford,0.46,1.1,-0.03,0.31
+2026,1,Miami,Stanford,0.46,1.1,-0.03,0.01
 2026,1,Miami (OH),Pittsburgh,0.07,0.26,-0.14,0.42
 2026,1,Michigan,Western Michigan,0.15,0.13,0.16,-0.04
 2026,1,Michigan State,Toledo,0.01,0.34,-0.18,0.1
@@ -89,11 +89,11 @@ season,week,team,opponent,cfb_off_epa_per_play,cfb_off_pass_epa,cfb_off_rush_epa
 2026,1,Nevada,Western Kentucky,0.5,0.23,0.57,0.03
 2026,1,New Mexico,Central Michigan,0.22,0.07,0.34,-0.18
 2026,1,New Mexico State,Mercyhurst,0.37,0.76,0.19,0.0
-2026,1,New Mexico State,Florida State,0.11,0.32,-0.07,0.14
 2026,1,New Mexico State,Florida State,0.11,0.32,-0.07,0.27
+2026,1,New Mexico State,Florida State,0.11,0.32,-0.07,0.14
 2026,1,North Carolina,TCU,-0.01,0.27,-0.35,-0.07
-2026,1,North Dakota State,Jacksonville State,0.16,0.41,0.11,-0.38
 2026,1,North Dakota State,Jacksonville State,0.16,0.41,0.11,0.53
+2026,1,North Dakota State,Jacksonville State,0.16,0.41,0.11,-0.38
 2026,1,North Dakota State,Fordham,0.26,0.38,0.14,0.0
 2026,1,Northern Illinois,Iowa,-0.42,-0.15,-0.47,0.03
 2026,1,North Texas,Indiana,0.05,0.15,0.0,0.65
@@ -112,24 +112,24 @@ season,week,team,opponent,cfb_off_epa_per_play,cfb_off_pass_epa,cfb_off_rush_epa
 2026,1,Purdue,Indiana State,0.33,0.63,0.17,0.0
 2026,1,Rice,Houston Christian,0.19,-0.2,0.31,0.0
 2026,1,Rutgers,Massachusetts,-0.02,0.19,-0.56,0.33
-2026,1,Sacramento State,Mississippi Valley State,0.25,0.61,0.13,0.0
-2026,1,Sacramento State,Eastern Michigan,-0.12,-0.14,-0.05,-0.17
 2026,1,Sacramento State,Eastern Michigan,-0.12,-0.14,-0.05,0.06
+2026,1,Sacramento State,Eastern Michigan,-0.12,-0.14,-0.05,-0.17
+2026,1,Sacramento State,Mississippi Valley State,0.25,0.61,0.13,0.0
 2026,1,Sam Houston,Troy,0.07,0.23,-0.33,0.16
 2026,1,San Diego State,Portland State,0.13,0.28,0.18,0.0
+2026,1,San José State,Eastern Michigan,0.07,0.36,-0.12,0.06
+2026,1,San José State,Eastern Michigan,0.07,0.36,-0.12,-0.17
 2026,1,San José State,USC,0.21,0.32,0.06,0.34
 2026,1,San José State,USC,0.21,0.32,0.06,0.23
-2026,1,San José State,Eastern Michigan,0.07,0.36,-0.12,-0.17
-2026,1,San José State,Eastern Michigan,0.07,0.36,-0.12,0.06
-2026,1,SMU,Florida State,0.36,0.56,0.13,0.14
 2026,1,SMU,Florida State,0.36,0.56,0.13,0.27
+2026,1,SMU,Florida State,0.36,0.56,0.13,0.14
 2026,1,South Alabama,SE Louisiana,0.09,0.08,0.15,0.0
 2026,1,South Carolina,Kent State,0.68,0.87,0.5,-0.08
 2026,1,Southern Miss,Alcorn State,0.35,0.13,0.46,0.0
 2026,1,South Florida,Florida International,-0.06,0.16,-0.1,-0.12
-2026,1,Stanford,Miami,0.01,0.07,-0.08,0.46
 2026,1,Stanford,Hawai'i,0.31,0.38,0.22,-0.08
 2026,1,Stanford,Hawai'i,0.31,0.38,0.22,0.05
+2026,1,Stanford,Miami,0.01,0.07,-0.08,0.46
 2026,1,Syracuse,New Hampshire,0.35,0.41,0.33,0.0
 2026,1,TCU,North Carolina,-0.07,-0.04,-0.03,-0.01
 2026,1,Temple,Rhode Island,0.17,0.27,0.15,0.0
@@ -147,12 +147,12 @@ season,week,team,opponent,cfb_off_epa_per_play,cfb_off_pass_epa,cfb_off_rush_epa
 2026,1,UCLA,California,0.41,0.01,0.75,-0.06
 2026,1,UConn,Lafayette,0.55,0.69,0.47,0.0
 2026,1,UL Monroe,Mississippi State,-0.08,-0.06,-0.06,0.64
+2026,1,UNLV,Memphis,0.02,-0.06,0.19,0.43
+2026,1,UNLV,Memphis,0.02,-0.06,0.19,0.22
 2026,1,UNLV,Hawai'i,0.07,-0.41,0.32,-0.08
 2026,1,UNLV,Hawai'i,0.07,-0.41,0.32,0.05
-2026,1,UNLV,Memphis,0.02,-0.06,0.19,0.22
-2026,1,UNLV,Memphis,0.02,-0.06,0.19,0.43
-2026,1,USC,San José State,0.34,0.28,0.39,0.21
 2026,1,USC,San José State,0.34,0.28,0.39,0.07
+2026,1,USC,San José State,0.34,0.28,0.39,0.21
 2026,1,USC,Fresno State,0.23,1.28,-0.53,-0.35
 2026,1,Utah,Idaho,0.51,0.68,0.45,0.0
 2026,1,Utah State,Idaho State,-0.06,-0.12,-0.03,0.0
@@ -1538,53 +1538,139 @@ season,week,team,opponent,cfb_off_epa_per_play,cfb_off_pass_epa,cfb_off_rush_epa
 2026,12,Wyoming,New Mexico,0.07,0.08,0.05,0.15
 2026,13,Air Force,New Mexico,0.02,0.14,-0.07,0.3
 2026,13,Akron,Buffalo,0.09,0.21,-0.02,0.11
-2026,13,App State,South Alabama,0.01,0.47,-0.37,0.16
+2026,13,Alabama,Auburn,0.07,0.16,0.0,0.2
+2026,13,App State,South Alabama,0.06,0.47,-0.28,0.18
+2026,13,Arizona,Arizona State,0.28,0.65,-0.16,-0.19
+2026,13,Arizona State,Arizona,-0.19,-0.29,0.04,0.28
+2026,13,Arkansas,LSU,-0.26,0.04,-0.52,0.17
+2026,13,Arkansas State,Troy,0.12,0.55,-0.03,-0.1
+2026,13,Army,Rice,0.24,-0.31,0.29,-0.07
+2026,13,Auburn,Alabama,0.2,0.69,0.12,0.07
 2026,13,Ball State,Central Michigan,-0.18,-0.28,0.09,0.05
-2026,13,Boston College,Miami,-0.2,-0.48,0.12,0.46
+2026,13,Baylor,Houston,0.22,0.05,0.57,0.19
+2026,13,Boise State,Colorado State,0.64,1.04,0.44,0.15
+2026,13,Boston College,Miami,-0.21,-0.5,0.12,0.46
+2026,13,Bowling Green,Massachusetts,-0.12,-0.01,-0.18,-0.06
 2026,13,Buffalo,Akron,0.11,0.17,0.08,0.09
+2026,13,BYU,Cincinnati,0.57,0.78,0.4,0.0
+2026,13,California,Pittsburgh,0.03,0.34,-0.46,-0.09
 2026,13,Central Michigan,Ball State,0.05,0.18,0.01,-0.18
 2026,13,Charlotte,Navy,0.45,0.87,-0.02,0.22
+2026,13,Cincinnati,BYU,0.0,-0.21,0.14,0.57
+2026,13,Clemson,South Carolina,0.15,0.31,0.01,-0.02
+2026,13,Coastal Carolina,James Madison,-0.24,-0.32,-0.15,0.54
+2026,13,Colorado,UCF,0.36,0.58,0.28,0.08
+2026,13,Colorado State,Boise State,0.15,0.24,0.2,0.64
+2026,13,Delaware,Jacksonville State,0.02,0.08,-0.1,0.18
+2026,13,Duke,Wake Forest,-0.12,-0.1,-0.25,0.16
+2026,13,East Carolina,Florida Atlantic,-0.1,-0.04,-0.05,0.24
 2026,13,Eastern Michigan,Kent State,-0.17,-0.36,0.09,-0.07
 2026,13,Florida,Florida State,-0.08,0.01,-0.07,-0.22
+2026,13,Florida Atlantic,East Carolina,0.24,0.36,0.15,-0.1
+2026,13,Florida International,Sam Houston,0.09,0.14,0.12,-0.08
 2026,13,Florida State,Florida,-0.22,-0.29,-0.12,-0.08
-2026,13,Georgia Southern,Louisiana Tech,0.29,0.44,0.12,-0.15
-2026,13,Illinois,Northwestern,-0.1,-0.26,-0.03,0.2
+2026,13,Fresno State,Oregon State,0.06,0.0,0.13,0.37
+2026,13,Georgia,Georgia Tech,0.58,0.69,0.51,-0.14
+2026,13,Georgia Southern,Louisiana Tech,0.41,0.44,0.37,-0.31
+2026,13,Georgia State,Louisiana,0.14,0.3,0.11,0.28
+2026,13,Georgia Tech,Georgia,-0.14,-0.46,-0.02,0.58
+2026,13,Hawai'i,Sacramento State,0.18,0.28,-0.16,0.07
+2026,13,Houston,Baylor,0.19,0.3,0.18,0.22
+2026,13,Illinois,Northwestern,-0.09,-0.26,-0.02,0.2
+2026,13,Indiana,Purdue,0.46,0.88,0.16,-0.02
 2026,13,Iowa,Nebraska,0.24,0.3,0.22,-0.22
+2026,13,Iowa State,Kansas State,0.41,0.63,0.31,-0.06
+2026,13,Jacksonville State,Delaware,0.18,0.22,0.08,0.02
+2026,13,James Madison,Coastal Carolina,0.54,0.86,0.35,-0.24
+2026,13,Kansas,Oklahoma State,0.24,-0.09,0.44,0.43
+2026,13,Kansas State,Iowa State,-0.06,0.35,-0.32,0.41
+2026,13,Kennesaw State,Western Kentucky,0.21,0.4,-0.08,0.2
 2026,13,Kent State,Eastern Michigan,-0.07,-0.05,-0.06,-0.17
 2026,13,Kentucky,Louisville,0.13,0.25,0.08,0.18
-2026,13,Louisiana Tech,Georgia Southern,-0.15,0.07,-0.21,0.29
+2026,13,Liberty,Missouri State,0.66,0.95,0.54,0.14
+2026,13,Louisiana,Georgia State,0.28,0.15,0.34,0.14
+2026,13,Louisiana Tech,Georgia Southern,-0.31,-0.04,-0.42,0.41
 2026,13,Louisville,Kentucky,0.18,-0.07,0.44,0.13
+2026,13,LSU,Arkansas,0.17,0.16,0.37,-0.26
+2026,13,Marshall,UL Monroe,0.13,-0.02,0.24,0.11
+2026,13,Maryland,Penn State,0.17,0.45,-0.1,0.19
+2026,13,Massachusetts,Bowling Green,-0.06,-0.3,0.08,-0.12
 2026,13,Memphis,Temple,0.12,0.37,0.0,0.17
-2026,13,Miami,Boston College,0.46,0.74,0.08,-0.2
-2026,13,Miami (OH),Western Michigan,0.3,0.28,0.36,0.16
+2026,13,Miami,Boston College,0.46,0.74,0.08,-0.21
+2026,13,Miami (OH),Western Michigan,0.28,0.28,0.32,0.16
 2026,13,Michigan,Ohio State,-0.23,-0.25,-0.23,0.47
+2026,13,Michigan State,Rutgers,0.04,0.05,0.04,0.06
+2026,13,Middle Tennessee,New Mexico State,0.47,1.7,-0.12,0.04
 2026,13,Minnesota,Wisconsin,-0.25,-0.11,-0.45,0.27
-2026,13,Mississippi State,Ole Miss,-0.01,-0.23,0.29,0.31
+2026,13,Mississippi State,Ole Miss,-0.02,-0.23,0.28,0.31
+2026,13,Missouri,Oklahoma,0.13,0.73,-0.51,0.1
+2026,13,Missouri State,Liberty,0.14,0.22,0.0,0.66
 2026,13,Navy,Charlotte,0.22,0.24,0.22,0.45
-2026,13,NC State,North Carolina,0.05,-0.1,0.31,0.22
+2026,13,NC State,North Carolina,0.02,-0.1,0.24,0.22
 2026,13,Nebraska,Iowa,-0.22,-0.24,-0.19,0.24
-2026,13,New Mexico,Air Force,0.3,0.57,0.09,0.02
-2026,13,North Carolina,NC State,0.22,0.45,-0.06,0.05
+2026,13,Nevada,UNLV,0.13,0.11,0.16,0.39
+2026,13,New Mexico,Air Force,0.3,0.57,0.1,0.02
+2026,13,New Mexico State,Middle Tennessee,0.04,0.19,0.0,0.47
+2026,13,North Carolina,NC State,0.22,0.45,-0.06,0.02
 2026,13,North Dakota State,San José State,0.18,0.56,0.08,-0.05
-2026,13,Northwestern,Illinois,0.2,0.07,0.29,-0.1
+2026,13,Northern Illinois,UTEP,-0.1,0.1,-0.24,0.01
+2026,13,North Texas,UAB,0.0,0.14,-0.02,-0.28
+2026,13,Northwestern,Illinois,0.2,0.07,0.29,-0.09
 2026,13,Notre Dame,Syracuse,0.55,0.63,0.49,-0.15
-2026,13,Ohio,Toledo,0.18,0.34,0.1,0.21
+2026,13,Ohio,Toledo,0.18,0.34,0.09,0.21
 2026,13,Ohio State,Michigan,0.47,0.52,0.41,-0.23
-2026,13,Ole Miss,Mississippi State,0.31,0.35,0.27,-0.01
+2026,13,Oklahoma,Missouri,0.1,0.23,-0.02,0.13
+2026,13,Oklahoma State,Kansas,0.43,0.55,0.33,0.24
+2026,13,Old Dominion,Southern Miss,-0.17,0.01,-0.43,0.0
+2026,13,Ole Miss,Mississippi State,0.31,0.35,0.27,-0.02
+2026,13,Oregon,Washington,0.13,0.28,0.03,0.14
+2026,13,Oregon State,Fresno State,0.37,0.4,0.35,0.06
+2026,13,Penn State,Maryland,0.19,0.33,0.05,0.17
+2026,13,Pittsburgh,California,-0.09,-0.3,0.06,0.03
+2026,13,Purdue,Indiana,-0.02,0.0,-0.05,0.46
+2026,13,Rice,Army,-0.07,-0.5,0.2,0.24
+2026,13,Rutgers,Michigan State,0.06,0.36,-0.15,0.04
+2026,13,Sacramento State,Hawai'i,0.07,0.21,-0.04,0.18
+2026,13,Sam Houston,Florida International,-0.08,-0.11,0.04,0.09
+2026,13,San Diego State,Washington State,-0.04,-0.01,0.1,0.15
 2026,13,San José State,North Dakota State,-0.05,-0.05,-0.02,0.18
-2026,13,South Alabama,App State,0.16,0.42,-0.02,0.01
+2026,13,SMU,Stanford,0.21,0.5,-0.13,0.29
+2026,13,South Alabama,App State,0.18,0.41,0.03,0.06
+2026,13,South Carolina,Clemson,-0.02,-0.06,0.02,0.15
+2026,13,Southern Miss,Old Dominion,0.0,0.23,-0.26,-0.17
+2026,13,South Florida,Tulane,0.07,0.15,-0.02,0.14
+2026,13,Stanford,SMU,0.29,0.38,0.28,0.21
 2026,13,Syracuse,Notre Dame,-0.15,-0.24,0.02,0.55
-2026,13,TCU,Texas Tech,0.01,0.49,-0.22,0.5
+2026,13,TCU,Texas Tech,0.01,0.49,-0.22,0.46
 2026,13,Temple,Memphis,0.17,-0.21,0.49,0.12
+2026,13,Tennessee,Vanderbilt,-0.05,0.07,-0.12,-0.34
 2026,13,Texas,Texas A&M,-0.14,0.01,-0.21,-0.28
-2026,13,Texas A&M,Texas,-0.28,-0.14,-0.45,-0.14
-2026,13,Texas Tech,TCU,0.5,0.9,0.01,0.01
+2026,13,Texas A&M,Texas,-0.28,-0.15,-0.45,-0.14
+2026,13,Texas State,Utah State,0.1,0.4,-0.27,0.23
+2026,13,Texas Tech,TCU,0.46,0.82,0.01,0.01
 2026,13,Toledo,Ohio,0.21,0.27,0.23,0.18
-2026,13,Tulsa,UTSA,0.11,0.31,-0.05,0.27
+2026,13,Troy,Arkansas State,-0.1,-0.17,-0.03,0.12
+2026,13,Tulane,South Florida,0.14,0.07,0.23,0.07
+2026,13,Tulsa,UTSA,0.11,0.29,-0.05,0.27
+2026,13,UAB,North Texas,-0.28,-0.14,-0.44,0.0
+2026,13,UCF,Colorado,0.08,0.25,0.13,0.36
+2026,13,UCLA,USC,-0.3,-0.01,-0.67,0.33
 2026,13,UConn,Wyoming,0.26,0.39,0.25,-0.02
+2026,13,UL Monroe,Marshall,0.11,0.24,0.15,0.13
+2026,13,UNLV,Nevada,0.39,0.61,0.25,0.13
+2026,13,USC,UCLA,0.33,0.43,0.28,-0.3
 2026,13,Utah,West Virginia,0.42,1.04,-0.1,0.23
+2026,13,Utah State,Texas State,0.23,0.43,0.04,0.1
+2026,13,UTEP,Northern Illinois,0.01,-0.15,0.26,-0.1
 2026,13,UTSA,Tulsa,0.27,0.62,-0.05,0.11
-2026,13,Western Michigan,Miami (OH),0.16,-0.01,0.34,0.3
+2026,13,Vanderbilt,Tennessee,-0.34,-0.42,-0.08,-0.05
+2026,13,Virginia,Virginia Tech,0.1,0.11,0.09,-0.22
+2026,13,Virginia Tech,Virginia,-0.22,0.09,-0.54,0.1
+2026,13,Wake Forest,Duke,0.16,0.37,0.04,-0.12
+2026,13,Washington,Oregon,0.14,0.22,0.06,0.13
+2026,13,Washington State,San Diego State,0.15,-0.21,0.16,-0.04
+2026,13,Western Kentucky,Kennesaw State,0.2,-0.06,0.47,0.21
+2026,13,Western Michigan,Miami (OH),0.16,-0.01,0.34,0.28
 2026,13,West Virginia,Utah,0.23,0.45,0.08,0.42
 2026,13,Wisconsin,Minnesota,0.27,0.75,0.25,-0.25
 2026,13,Wyoming,UConn,-0.02,-0.02,-0.02,0.26
