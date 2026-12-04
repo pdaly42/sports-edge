@@ -365,3 +365,4 @@ date,sport,game_id,away_team,home_team,away_score,home_score,pick_type,side,team
 2026-12-01,basketball_nba,3247d10b995acdf0f33dcc9a9a41b199,Memphis Grizzlies,Philadelphia 76ers,97,103,ml,away,Memphis Grizzlies,169,0.0838,0.1905,moderate,0.6381,loss,-1.0,2026-12-02T03:53:52
 2026-12-01,basketball_nba,0afc051c7af2551d2155356da71536b6,New York Knicks,Chicago Bulls,117,123,ml,home,Chicago Bulls,247,0.1147,0.3612,moderate,0.6599,win,2.47,2026-12-02T03:53:52
 2026-12-03,basketball_nba,8710b631f69438db26a552b01d05929e,Washington Wizards,Miami Heat,121,125,ml,away,Washington Wizards,360,0.1,0.4258,moderate,0.5434,loss,-1.0,2026-12-04T04:01:24
+2026-12-03,americanfootball_nfl,06e52a676b516186989e3b181a37c8a7,Kansas City Chiefs,Los Angeles Rams,17,10,ats,ats-home,Los Angeles Rams +1.5,-116,0.0803,0.0806,strong,0.5803,loss,-1.0,2026-12-04T15:37:55
