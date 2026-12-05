@@ -366,3 +366,6 @@ date,sport,game_id,away_team,home_team,away_score,home_score,pick_type,side,team
 2026-12-01,basketball_nba,0afc051c7af2551d2155356da71536b6,New York Knicks,Chicago Bulls,117,123,ml,home,Chicago Bulls,247,0.1147,0.3612,moderate,0.6599,win,2.47,2026-12-02T03:53:52
 2026-12-03,basketball_nba,8710b631f69438db26a552b01d05929e,Washington Wizards,Miami Heat,121,125,ml,away,Washington Wizards,360,0.1,0.4258,moderate,0.5434,loss,-1.0,2026-12-04T04:01:24
 2026-12-03,americanfootball_nfl,06e52a676b516186989e3b181a37c8a7,Kansas City Chiefs,Los Angeles Rams,17,10,ats,ats-home,Los Angeles Rams +1.5,-116,0.0803,0.0806,strong,0.5803,loss,-1.0,2026-12-04T15:37:55
+2026-12-04,basketball_nba,9a5909940102f54ed4492ad19236373b,Philadelphia 76ers,Atlanta Hawks,98,107,ml,home,Atlanta Hawks,-106,0.0801,0.1188,moderate,0.7627,win,0.9434,2026-12-05T11:39:17
+2026-12-04,basketball_nba,efc7c7c4a8de1f77ebb8ecd5d7282038,San Antonio Spurs,Dallas Mavericks,129,122,ml,home,Dallas Mavericks,270,0.1019,0.3432,moderate,0.6008,loss,-1.0,2026-12-05T11:39:17
+2026-12-04,americanfootball_ncaaf,b1917ee07022b77bfd3b3d8be9123f28,Jacksonville State Gamecocks,Liberty Flames,20,17,ats,ats-home,Liberty Flames -11.5,-110,0.0558,0.0611,moderate,0.5558,loss,-1.0,2026-12-05T11:39:17
