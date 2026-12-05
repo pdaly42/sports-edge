@@ -1,6 +1,169 @@
 {
-  "generated_at": "2026-12-05T19:55:17.223051+00:00",
+  "generated_at": "2026-12-05T21:04:33.588059+00:00",
   "date": "2026-12-05",
-  "odds_available": false,
-  "games": []
+  "odds_available": true,
+  "games": [
+    {
+      "id": "660e53501179ad96e6e960f9b259529e",
+      "sport": "basketball_nba",
+      "sport_label": "NBA",
+      "commence_time": "2026-12-06T00:40:00Z",
+      "home_team": "Detroit Pistons",
+      "away_team": "Boston Celtics",
+      "home_odds": 181,
+      "away_odds": -210,
+      "spread": {
+        "point": 5.5,
+        "price": -109
+      },
+      "total": {
+        "line": 206.5,
+        "over": -108,
+        "under": -112
+      },
+      "model_home_prob": 0.5684,
+      "model_away_prob": 0.4316,
+      "model_home_prob_shrunk": 0.4116,
+      "model_away_prob_shrunk": 0.5884,
+      "home_no_vig_prob": 0.3444,
+      "away_no_vig_prob": 0.6556,
+      "home_edge": 0.0672,
+      "away_edge": -0.0672,
+      "home_ev": 0.1566,
+      "away_ev": -0.1314,
+      "home_kelly": 0.0216,
+      "away_kelly": 0.0,
+      "best_bet": null
+    },
+    {
+      "id": "c831f17ecf92e2899770e70dd077daad",
+      "sport": "basketball_nba",
+      "sport_label": "NBA",
+      "commence_time": "2026-12-06T03:10:00Z",
+      "home_team": "Portland Trail Blazers",
+      "away_team": "Memphis Grizzlies",
+      "home_odds": -178,
+      "away_odds": 152,
+      "spread": {
+        "point": -4.5,
+        "price": -105
+      },
+      "total": {
+        "line": 223.5,
+        "over": -108,
+        "under": -112
+      },
+      "model_home_prob": 0.5867,
+      "model_away_prob": 0.4133,
+      "model_home_prob_shrunk": 0.6082,
+      "model_away_prob_shrunk": 0.3918,
+      "home_no_vig_prob": 0.6174,
+      "away_no_vig_prob": 0.3826,
+      "home_edge": -0.0092,
+      "away_edge": 0.0092,
+      "home_ev": -0.0502,
+      "away_ev": -0.0126,
+      "home_kelly": 0.0,
+      "away_kelly": 0.0,
+      "best_bet": null
+    },
+    {
+      "id": "10779f897a0eba5e7c3d5805ba179cdf",
+      "sport": "americanfootball_ncaaf",
+      "sport_label": "CFB",
+      "commence_time": "2026-12-05T21:15:00Z",
+      "home_team": "Georgia Bulldogs",
+      "away_team": "Texas Longhorns",
+      "home_odds": -300,
+      "away_odds": 250,
+      "spread": {
+        "point": -7.5,
+        "price": -110
+      },
+      "total": {
+        "line": 43.5,
+        "over": -118,
+        "under": -102
+      },
+      "model_home_prob": 0.6498,
+      "model_away_prob": 0.3502,
+      "model_home_prob_shrunk": 0.7018,
+      "model_away_prob_shrunk": 0.2982,
+      "home_no_vig_prob": 0.7241,
+      "away_no_vig_prob": 0.2759,
+      "home_edge": -0.0223,
+      "away_edge": 0.0223,
+      "home_ev": -0.0642,
+      "away_ev": 0.0436,
+      "home_kelly": 0.0,
+      "away_kelly": 0.0044,
+      "best_bet": null,
+      "spread_analysis": {
+        "line": -7.5,
+        "odds": -110,
+        "model_p_home_covers": 0.5299,
+        "model_p_away_covers": 0.4701,
+        "home_edge": 0.0299,
+        "away_edge": -0.0299,
+        "home_ev": 0.0116,
+        "away_ev": -0.1025,
+        "best_ats_bet": null
+      },
+      "home_ranked": true,
+      "away_ranked": true
+    },
+    {
+      "id": "95fd102b4a525d900e4ef4991a705bba",
+      "sport": "americanfootball_ncaaf",
+      "sport_label": "CFB",
+      "commence_time": "2026-12-06T01:00:00Z",
+      "home_team": "Indiana Hoosiers",
+      "away_team": "UCLA Bruins",
+      "home_odds": -650,
+      "away_odds": 525,
+      "spread": {
+        "point": -14.0,
+        "price": -110
+      },
+      "total": {
+        "line": 39.5,
+        "over": -118,
+        "under": -102
+      },
+      "model_home_prob": 0.7947,
+      "model_away_prob": 0.2053,
+      "model_home_prob_shrunk": 0.8293,
+      "model_away_prob_shrunk": 0.1707,
+      "home_no_vig_prob": 0.8442,
+      "away_no_vig_prob": 0.1558,
+      "home_edge": -0.0148,
+      "away_edge": 0.0148,
+      "home_ev": -0.0431,
+      "away_ev": 0.0668,
+      "home_kelly": 0.0,
+      "away_kelly": 0.0032,
+      "best_bet": null,
+      "spread_analysis": {
+        "line": -14.0,
+        "odds": -110,
+        "model_p_home_covers": 0.541,
+        "model_p_away_covers": 0.459,
+        "home_edge": 0.041,
+        "away_edge": -0.041,
+        "home_ev": 0.0328,
+        "away_ev": -0.1237,
+        "best_ats_bet": {
+          "side": "home",
+          "team": "Indiana Hoosiers",
+          "line": -14.0,
+          "odds": -110,
+          "edge": 0.041,
+          "ev": 0.0328,
+          "strength": "moderate"
+        }
+      },
+      "home_ranked": true,
+      "away_ranked": true
+    }
+  ]
 }
