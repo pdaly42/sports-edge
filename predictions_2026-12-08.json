@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T02:44:40.799788+00:00",
+  "generated_at": "2026-12-08T23:53:03.654843+00:00",
   "date": "2026-12-08",
   "odds_available": true,
   "games": [
@@ -7,19 +7,19 @@
       "id": "d227a4aed470de9d15141e0e5fd3191e",
       "sport": "basketball_nba",
       "sport_label": "NBA",
-      "commence_time": "2026-12-09T00:10:00Z",
+      "commence_time": "2026-12-09T00:15:00Z",
       "home_team": "Atlanta Hawks",
       "away_team": "Boston Celtics",
       "home_odds": 171,
       "away_odds": -200,
       "spread": {
         "point": 5.5,
-        "price": -115
+        "price": -113
       },
       "total": {
-        "line": 216.5,
-        "over": -108,
-        "under": -112
+        "line": 217.5,
+        "over": -107,
+        "under": -113
       },
       "model_home_prob": 0.3676,
       "model_away_prob": 0.6324,
@@ -42,38 +42,38 @@
       "commence_time": "2026-12-09T02:40:00Z",
       "home_team": "Memphis Grizzlies",
       "away_team": "San Antonio Spurs",
-      "home_odds": 283,
-      "away_odds": -350,
+      "home_odds": 320,
+      "away_odds": -395,
       "spread": {
-        "point": 8.5,
-        "price": -108
+        "point": 9.5,
+        "price": -105
       },
       "total": {
-        "line": 219.5,
-        "over": -108,
-        "under": -112
+        "line": 216.5,
+        "over": -110,
+        "under": -110
       },
       "model_home_prob": 0.7072,
       "model_away_prob": 0.2928,
-      "model_home_prob_shrunk": 0.3881,
-      "model_away_prob_shrunk": 0.6119,
-      "home_no_vig_prob": 0.2513,
-      "away_no_vig_prob": 0.7487,
-      "home_edge": 0.1368,
-      "away_edge": -0.1368,
-      "home_ev": 0.4864,
-      "away_ev": -0.2133,
-      "home_kelly": 0.043,
+      "model_home_prob_shrunk": 0.373,
+      "model_away_prob_shrunk": 0.627,
+      "home_no_vig_prob": 0.2298,
+      "away_no_vig_prob": 0.7702,
+      "home_edge": 0.1432,
+      "away_edge": -0.1432,
+      "home_ev": 0.5667,
+      "away_ev": -0.2143,
+      "home_kelly": 0.0443,
       "away_kelly": 0.0,
       "best_bet": {
         "side": "home",
         "team": "Memphis Grizzlies",
-        "odds": 283,
-        "edge": 0.1368,
-        "ev": 0.4864,
+        "odds": 320,
+        "edge": 0.1432,
+        "ev": 0.5667,
         "strength": "strong"
       },
-      "justification": "Memphis Grizzlies's avg point differential is -2.6 vs San Antonio Spurs's -9.7 over the last 10 games. Model prices Memphis Grizzlies at 70.7% \u2014 a +13.7% edge over the market line."
+      "justification": "Memphis Grizzlies's avg point differential is -2.6 vs San Antonio Spurs's -9.7 over the last 10 games. Model prices Memphis Grizzlies at 70.7% \u2014 a +14.3% edge over the market line."
     }
   ]
 }
