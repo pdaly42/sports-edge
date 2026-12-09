@@ -373,3 +373,4 @@ date,sport,game_id,away_team,home_team,away_score,home_score,pick_type,side,team
 2026-12-06,americanfootball_nfl,f8a92363386bd337975650879086cca6,Los Angeles Chargers,Tampa Bay Buccaneers,12,20,ml,away,Los Angeles Chargers,750,0.0856,0.6851,moderate,0.3979,loss,-1.0,2026-12-06T21:02:54
 2026-12-06,americanfootball_nfl,c94419ba8fb818fc36a5b21b526aab75,Detroit Lions,Atlanta Falcons,20,12,ml,home,Atlanta Falcons,750,0.0961,0.7775,moderate,0.4333,loss,-1.0,2026-12-07T12:54:42
 2026-12-06,americanfootball_nfl,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,33,20,ml,home,New Orleans Saints,200,0.0879,0.2992,moderate,0.6381,loss,-1.0,2026-12-07T12:54:42
+2026-12-08,basketball_nba,c3b57d1696c9a70238a581ec77f73205,San Antonio Spurs,Memphis Grizzlies,109,91,ml,home,Memphis Grizzlies,320,0.1432,0.5667,strong,0.7072,loss,-1.0,2026-12-09T16:11:19
