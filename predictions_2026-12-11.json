@@ -1,0 +1,47 @@
+{
+  "generated_at": "2026-12-11T06:20:20.469811+00:00",
+  "date": "2026-12-11",
+  "odds_available": true,
+  "games": [
+    {
+      "id": "dbacd94b21acb42d8ed42a76ed0f7a73",
+      "sport": "basketball_nba",
+      "sport_label": "NBA",
+      "commence_time": "2026-12-12T01:10:00Z",
+      "home_team": "Boston Celtics",
+      "away_team": "San Antonio Spurs",
+      "home_odds": 114,
+      "away_odds": -130,
+      "spread": {
+        "point": 1.5,
+        "price": -104
+      },
+      "total": {
+        "line": 211.5,
+        "over": -115,
+        "under": -105
+      },
+      "model_home_prob": 0.8141,
+      "model_away_prob": 0.1859,
+      "model_home_prob_shrunk": 0.561,
+      "model_away_prob_shrunk": 0.439,
+      "home_no_vig_prob": 0.4526,
+      "away_no_vig_prob": 0.5474,
+      "home_edge": 0.1085,
+      "away_edge": -0.1085,
+      "home_ev": 0.2006,
+      "away_ev": -0.2234,
+      "home_kelly": 0.044,
+      "away_kelly": 0.0,
+      "best_bet": {
+        "side": "home",
+        "team": "Boston Celtics",
+        "odds": 114,
+        "edge": 0.1085,
+        "ev": 0.2006,
+        "strength": "moderate"
+      },
+      "justification": "Boston Celtics's avg point differential is +9.9 vs San Antonio Spurs's -9.7 over the last 10 games. Boston Celtics have a 2-day rest edge over San Antonio Spurs. Model prices Boston Celtics at 81.4% \u2014 a +10.8% edge over the market line."
+    }
+  ]
+}
