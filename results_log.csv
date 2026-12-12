@@ -375,3 +375,4 @@ date,sport,game_id,away_team,home_team,away_score,home_score,pick_type,side,team
 2026-12-06,americanfootball_nfl,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,33,20,ml,home,New Orleans Saints,200,0.0879,0.2992,moderate,0.6381,loss,-1.0,2026-12-07T12:54:42
 2026-12-08,basketball_nba,c3b57d1696c9a70238a581ec77f73205,San Antonio Spurs,Memphis Grizzlies,109,91,ml,home,Memphis Grizzlies,320,0.1432,0.5667,strong,0.7072,loss,-1.0,2026-12-09T16:11:19
 2026-12-10,basketball_nba,08522dc3db2b639b91f104d6bfb17fc4,Chicago Bulls,Orlando Magic,106,101,ml,away,Chicago Bulls,276,0.1243,0.4403,strong,0.6731,win,2.76,2026-12-11T04:02:30
+2026-12-11,basketball_nba,dbacd94b21acb42d8ed42a76ed0f7a73,San Antonio Spurs,Boston Celtics,84,94,ml,home,Boston Celtics,114,0.1085,0.2006,moderate,0.8141,win,1.14,2026-12-12T03:54:42
