@@ -1,0 +1,263 @@
+{
+  "generated_at": "2026-12-12T06:18:44.564379+00:00",
+  "date": "2026-12-12",
+  "odds_available": true,
+  "games": [
+    {
+      "id": "2bc28d93b1ed10f1fe59e33cbcff8120",
+      "sport": "basketball_nba",
+      "sport_label": "NBA",
+      "commence_time": "2026-12-12T22:10:00Z",
+      "home_team": "Memphis Grizzlies",
+      "away_team": "Milwaukee Bucks",
+      "home_odds": -370,
+      "away_odds": 320,
+      "spread": {
+        "point": -9.5,
+        "price": -106
+      },
+      "total": {
+        "line": 225.5,
+        "over": -112,
+        "under": -108
+      },
+      "model_home_prob": 0.5646,
+      "model_away_prob": 0.4354,
+      "model_home_prob_shrunk": 0.7068,
+      "model_away_prob_shrunk": 0.2932,
+      "home_no_vig_prob": 0.7678,
+      "away_no_vig_prob": 0.2322,
+      "home_edge": -0.061,
+      "away_edge": 0.061,
+      "home_ev": -0.1021,
+      "away_ev": 0.2313,
+      "home_kelly": 0.0,
+      "away_kelly": 0.0181,
+      "best_bet": null
+    },
+    {
+      "id": "60f59ebe9a78cc2431a8f7222a5c2c4b",
+      "sport": "basketball_nba",
+      "sport_label": "NBA",
+      "commence_time": "2026-12-13T00:10:00Z",
+      "home_team": "Washington Wizards",
+      "away_team": "Charlotte Hornets",
+      "home_odds": -104,
+      "away_odds": -109,
+      "spread": {
+        "point": 1.5,
+        "price": -114
+      },
+      "total": {
+        "line": 217.5,
+        "over": -110,
+        "under": -110
+      },
+      "model_home_prob": 0.3766,
+      "model_away_prob": 0.6234,
+      "model_home_prob_shrunk": 0.459,
+      "model_away_prob_shrunk": 0.541,
+      "home_no_vig_prob": 0.4943,
+      "away_no_vig_prob": 0.5057,
+      "home_edge": -0.0353,
+      "away_edge": 0.0353,
+      "home_ev": -0.0997,
+      "away_ev": 0.0373,
+      "home_kelly": 0.0,
+      "away_kelly": 0.0102,
+      "best_bet": null
+    },
+    {
+      "id": "ce52f05acc97569d227181b0b9bc145d",
+      "sport": "basketball_nba",
+      "sport_label": "NBA",
+      "commence_time": "2026-12-13T00:40:00Z",
+      "home_team": "Philadelphia 76ers",
+      "away_team": "Orlando Magic",
+      "home_odds": -146,
+      "away_odds": 130,
+      "spread": {
+        "point": -3.5,
+        "price": -110
+      },
+      "total": {
+        "line": 215.5,
+        "over": -108,
+        "under": -112
+      },
+      "model_home_prob": 0.3757,
+      "model_away_prob": 0.6243,
+      "model_home_prob_shrunk": 0.5167,
+      "model_away_prob_shrunk": 0.4833,
+      "home_no_vig_prob": 0.5772,
+      "away_no_vig_prob": 0.4228,
+      "home_edge": -0.0604,
+      "away_edge": 0.0604,
+      "home_ev": -0.1293,
+      "away_ev": 0.1115,
+      "home_kelly": 0.0,
+      "away_kelly": 0.0214,
+      "best_bet": null
+    },
+    {
+      "id": "85fb474afed9c2bc86f25ee774cce375",
+      "sport": "basketball_nba",
+      "sport_label": "NBA",
+      "commence_time": "2026-12-13T01:10:00Z",
+      "home_team": "Cleveland Cavaliers",
+      "away_team": "Golden State Warriors",
+      "home_odds": -142,
+      "away_odds": 124,
+      "spread": {
+        "point": -2.5,
+        "price": -115
+      },
+      "total": {
+        "line": 233.5,
+        "over": -110,
+        "under": -110
+      },
+      "model_home_prob": 0.5944,
+      "model_away_prob": 0.4056,
+      "model_home_prob_shrunk": 0.5759,
+      "model_away_prob_shrunk": 0.4241,
+      "home_no_vig_prob": 0.5679,
+      "away_no_vig_prob": 0.4321,
+      "home_edge": 0.0079,
+      "away_edge": -0.0079,
+      "home_ev": -0.0186,
+      "away_ev": -0.0499,
+      "home_kelly": 0.0,
+      "away_kelly": 0.0,
+      "best_bet": null
+    },
+    {
+      "id": "107805571c077145074f4d64f1f3fc7d",
+      "sport": "basketball_nba",
+      "sport_label": "NBA",
+      "commence_time": "2026-12-13T01:40:00Z",
+      "home_team": "Miami Heat",
+      "away_team": "New York Knicks",
+      "home_odds": -136,
+      "away_odds": 116,
+      "spread": {
+        "point": -2.5,
+        "price": -110
+      },
+      "total": {
+        "line": 224.5,
+        "over": -110,
+        "under": -110
+      },
+      "model_home_prob": 0.6155,
+      "model_away_prob": 0.3845,
+      "model_home_prob_shrunk": 0.5728,
+      "model_away_prob_shrunk": 0.4272,
+      "home_no_vig_prob": 0.5545,
+      "away_no_vig_prob": 0.4455,
+      "home_edge": 0.0183,
+      "away_edge": -0.0183,
+      "home_ev": -0.006,
+      "away_ev": -0.0773,
+      "home_kelly": 0.0,
+      "away_kelly": 0.0,
+      "best_bet": null
+    },
+    {
+      "id": "8a13fda6e93d0296138ec932e27ce4c7",
+      "sport": "basketball_nba",
+      "sport_label": "NBA",
+      "commence_time": "2026-12-13T02:10:00Z",
+      "home_team": "Phoenix Suns",
+      "away_team": "Minnesota Timberwolves",
+      "home_odds": 114,
+      "away_odds": -130,
+      "spread": {
+        "point": 2.5,
+        "price": -115
+      },
+      "total": {
+        "line": 216.5,
+        "over": -108,
+        "under": -112
+      },
+      "model_home_prob": 0.4263,
+      "model_away_prob": 0.5737,
+      "model_home_prob_shrunk": 0.4447,
+      "model_away_prob_shrunk": 0.5553,
+      "home_no_vig_prob": 0.4526,
+      "away_no_vig_prob": 0.5474,
+      "home_edge": -0.0079,
+      "away_edge": 0.0079,
+      "home_ev": -0.0484,
+      "away_ev": -0.0175,
+      "home_kelly": 0.0,
+      "away_kelly": 0.0,
+      "best_bet": null
+    },
+    {
+      "id": "35922eac8c75252400466bad9209f15b",
+      "sport": "basketball_nba",
+      "sport_label": "NBA",
+      "commence_time": "2026-12-13T02:40:00Z",
+      "home_team": "Utah Jazz",
+      "away_team": "Denver Nuggets",
+      "home_odds": 180,
+      "away_odds": -198,
+      "spread": {
+        "point": 5.5,
+        "price": -105
+      },
+      "total": {
+        "line": 235.5,
+        "over": -108,
+        "under": -112
+      },
+      "model_home_prob": 0.5811,
+      "model_away_prob": 0.4189,
+      "model_home_prob_shrunk": 0.4191,
+      "model_away_prob_shrunk": 0.5809,
+      "home_no_vig_prob": 0.3496,
+      "away_no_vig_prob": 0.6504,
+      "home_edge": 0.0694,
+      "away_edge": -0.0694,
+      "home_ev": 0.1733,
+      "away_ev": -0.1256,
+      "home_kelly": 0.0241,
+      "away_kelly": 0.0,
+      "best_bet": null
+    },
+    {
+      "id": "eb651a48ccd86464f3eb0a41dd67d465",
+      "sport": "basketball_nba",
+      "sport_label": "NBA",
+      "commence_time": "2026-12-13T03:10:00Z",
+      "home_team": "Portland Trail Blazers",
+      "away_team": "Atlanta Hawks",
+      "home_odds": -116,
+      "away_odds": -101,
+      "spread": {
+        "point": -1.5,
+        "price": -114
+      },
+      "total": {
+        "line": 226.5,
+        "over": -110,
+        "under": -110
+      },
+      "model_home_prob": 0.3832,
+      "model_away_prob": 0.6168,
+      "model_home_prob_shrunk": 0.4766,
+      "model_away_prob_shrunk": 0.5234,
+      "home_no_vig_prob": 0.5166,
+      "away_no_vig_prob": 0.4834,
+      "home_edge": -0.04,
+      "away_edge": 0.04,
+      "home_ev": -0.1126,
+      "away_ev": 0.0416,
+      "home_kelly": 0.0,
+      "away_kelly": 0.0105,
+      "best_bet": null
+    }
+  ]
+}
