@@ -1899,6 +1899,8 @@ season,week,team,full_name,position,report_status
 2026,14,IND,Micheal Clemons,DE,Questionable
 2026,14,IND,Will Mallory,TE,Out
 2026,14,IND,Seth McGowan,RB,Questionable
+2026,14,JAX,Parker Washington,WR,Out
+2026,14,JAX,Bhayshul Tuten,RB,Questionable
 2026,14,KC,L'Jarius Sneed,CB,Out
 2026,14,KC,Omarr Norman-Lott,DT,Out
 2026,14,LA,Myles Garrett,LB,Questionable
@@ -1929,7 +1931,6 @@ season,week,team,full_name,position,report_status
 2026,14,NO,Tyler Shough,QB,Out
 2026,14,NO,Barion Brown,WR,Out
 2026,14,NO,CJ Donaldson,RB,Out
-2026,14,NYG,Tyrone Tracy Jr.,RB,Questionable
 2026,14,NYG,Korie Black,CB,Questionable
 2026,14,NYJ,Jamien Sherwood,LB,Questionable
 2026,14,NYJ,Marcelino McCrary-Ball,LB,Questionable
@@ -1943,6 +1944,10 @@ season,week,team,full_name,position,report_status
 2026,14,PHI,Tank Bigsby,RB,Questionable
 2026,14,PHI,Kelee Ringo,CB,Out
 2026,14,PHI,Jeremiah Trotter Jr.,LB,Out
+2026,14,PIT,Rico Dowdle,RB,Questionable
+2026,14,PIT,Brandin Echols,CB,Out
+2026,14,PIT,Jack Sawyer,LB,Out
+2026,14,PIT,Donte Kent,CB,Out
 2026,14,SEA,Jarran Reed,DT,Doubtful
 2026,14,SEA,Michael Dickson,P,Questionable
 2026,14,SEA,Quenton Nelson,G,Questionable
