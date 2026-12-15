@@ -1,0 +1,79 @@
+{
+  "generated_at": "2026-12-15T10:29:50.081704+00:00",
+  "date": "2026-12-15",
+  "odds_available": true,
+  "games": [
+    {
+      "id": "e57194a2289b9f9bbc6466242a468a0b",
+      "sport": "basketball_nba",
+      "sport_label": "NBA",
+      "commence_time": "2026-12-16T01:11:00Z",
+      "home_team": "Cleveland Cavaliers",
+      "away_team": "San Antonio Spurs",
+      "home_odds": 162,
+      "away_odds": -190,
+      "spread": {
+        "point": 4.5,
+        "price": -108
+      },
+      "total": {
+        "line": 226.5,
+        "over": -105,
+        "under": -115
+      },
+      "model_home_prob": 0.7699,
+      "model_away_prob": 0.2301,
+      "model_home_prob_shrunk": 0.4886,
+      "model_away_prob_shrunk": 0.5114,
+      "home_no_vig_prob": 0.3681,
+      "away_no_vig_prob": 0.6319,
+      "home_edge": 0.1205,
+      "away_edge": -0.1205,
+      "home_ev": 0.2803,
+      "away_ev": -0.2195,
+      "home_kelly": 0.0433,
+      "away_kelly": 0.0,
+      "best_bet": {
+        "side": "home",
+        "team": "Cleveland Cavaliers",
+        "odds": 162,
+        "edge": 0.1205,
+        "ev": 0.2803,
+        "strength": "strong"
+      },
+      "justification": "Cleveland Cavaliers's avg point differential is +11.2 vs San Antonio Spurs's -9.7 over the last 10 games. Model prices Cleveland Cavaliers at 77.0% \u2014 a +12.0% edge over the market line."
+    },
+    {
+      "id": "bade1318616ed803656414ff90a37fb5",
+      "sport": "basketball_nba",
+      "sport_label": "NBA",
+      "commence_time": "2026-12-16T04:10:00Z",
+      "home_team": "Portland Trail Blazers",
+      "away_team": "Denver Nuggets",
+      "home_odds": 108,
+      "away_odds": -121,
+      "spread": {
+        "point": 1.5,
+        "price": -108
+      },
+      "total": {
+        "line": 231.5,
+        "over": -115,
+        "under": -105
+      },
+      "model_home_prob": 0.518,
+      "model_away_prob": 0.482,
+      "model_home_prob_shrunk": 0.4827,
+      "model_away_prob_shrunk": 0.5173,
+      "home_no_vig_prob": 0.4675,
+      "away_no_vig_prob": 0.5325,
+      "home_edge": 0.0151,
+      "away_edge": -0.0151,
+      "home_ev": 0.004,
+      "away_ev": -0.0551,
+      "home_kelly": 0.0009,
+      "away_kelly": 0.0,
+      "best_bet": null
+    }
+  ]
+}
