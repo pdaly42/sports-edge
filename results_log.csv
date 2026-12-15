@@ -379,3 +379,4 @@ date,sport,game_id,away_team,home_team,away_score,home_score,pick_type,side,team
 2026-12-13,americanfootball_nfl,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons,Cleveland Browns,13,27,ml,away,Atlanta Falcons,152,0.081,0.1783,moderate,0.6565,loss,-1.0,2026-12-13T22:30:51
 2026-12-13,americanfootball_nfl,180b5fa7ea6bd0d2d9ddb9ba5ee38cc0,Kansas City Chiefs,Cincinnati Bengals,20,30,ats,ats-home,Cincinnati Bengals +2.5,-103,0.0819,0.1469,strong,0.5819,win,0.9709,2026-12-13T22:30:51
 2026-12-13,americanfootball_nfl,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,12,27,ml,away,Los Angeles Rams,210,0.0972,0.2695,moderate,0.6362,loss,-1.0,2026-12-14T02:18:21
+2026-12-14,basketball_nba,8c46b2e825f00219fbdec92b9216d252,Philadelphia 76ers,Orlando Magic,101,133,ml,home,Orlando Magic,124,0.0832,0.1511,moderate,0.7081,win,1.24,2026-12-15T03:06:57
