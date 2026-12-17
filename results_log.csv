@@ -382,3 +382,5 @@ date,sport,game_id,away_team,home_team,away_score,home_score,pick_type,side,team
 2026-12-14,basketball_nba,8c46b2e825f00219fbdec92b9216d252,Philadelphia 76ers,Orlando Magic,101,133,ml,home,Orlando Magic,124,0.0832,0.1511,moderate,0.7081,win,1.24,2026-12-15T03:06:57
 2026-12-14,basketball_nba,c4840ea749393e514e5c22fa27b3ee75,Miami Heat,Chicago Bulls,125,120,ml,home,Chicago Bulls,242,0.0921,0.2801,moderate,0.5891,loss,-1.0,2026-12-15T08:11:29
 2026-12-15,basketball_nba,e57194a2289b9f9bbc6466242a468a0b,San Antonio Spurs,Cleveland Cavaliers,117,113,ml,home,Cleveland Cavaliers,162,0.1205,0.2803,strong,0.7699,loss,-1.0,2026-12-16T04:54:55
+2026-12-16,basketball_nba,f1c980f857dd11d640f972dc5a5f09e3,Cleveland Cavaliers,Orlando Magic,130,112,ml,away,Cleveland Cavaliers,120,0.083,0.1429,moderate,0.7131,win,1.2,2026-12-17T09:26:59
+2026-12-16,basketball_nba,e746cc4d682ab4de0e5f5f8d43e995c2,Utah Jazz,Chicago Bulls,96,131,ml,home,Chicago Bulls,-108,0.0979,0.1649,moderate,0.8332,win,0.9259,2026-12-17T09:26:59
