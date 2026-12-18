@@ -384,3 +384,6 @@ date,sport,game_id,away_team,home_team,away_score,home_score,pick_type,side,team
 2026-12-15,basketball_nba,e57194a2289b9f9bbc6466242a468a0b,San Antonio Spurs,Cleveland Cavaliers,117,113,ml,home,Cleveland Cavaliers,162,0.1205,0.2803,strong,0.7699,loss,-1.0,2026-12-16T04:54:55
 2026-12-16,basketball_nba,f1c980f857dd11d640f972dc5a5f09e3,Cleveland Cavaliers,Orlando Magic,130,112,ml,away,Cleveland Cavaliers,120,0.083,0.1429,moderate,0.7131,win,1.2,2026-12-17T09:26:59
 2026-12-16,basketball_nba,e746cc4d682ab4de0e5f5f8d43e995c2,Utah Jazz,Chicago Bulls,96,131,ml,home,Chicago Bulls,-108,0.0979,0.1649,moderate,0.8332,win,0.9259,2026-12-17T09:26:59
+2026-12-17,basketball_nba,bbac99a30df5c40cf51a325fe9bc2847,Dallas Mavericks,Philadelphia 76ers,108,111,ml,away,Dallas Mavericks,280,0.106,0.3756,moderate,0.6093,loss,-1.0,2026-12-18T09:18:02
+2026-12-17,basketball_nba,e70266663a38061d0040939fdb73dfbf,Portland Trail Blazers,Indiana Pacers,108,100,ml,home,Indiana Pacers,120,0.0875,0.1593,moderate,0.7311,loss,-1.0,2026-12-18T09:18:02
+2026-12-17,americanfootball_nfl,790af233087803c297861901ffa271d7,San Francisco 49ers,Los Angeles Chargers,31,21,ml,home,Los Angeles Chargers,480,0.0809,0.4405,moderate,0.4371,loss,-1.0,2026-12-18T09:18:02
