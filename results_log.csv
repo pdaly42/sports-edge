@@ -387,3 +387,6 @@ date,sport,game_id,away_team,home_team,away_score,home_score,pick_type,side,team
 2026-12-17,basketball_nba,bbac99a30df5c40cf51a325fe9bc2847,Dallas Mavericks,Philadelphia 76ers,108,111,ml,away,Dallas Mavericks,280,0.106,0.3756,moderate,0.6093,loss,-1.0,2026-12-18T09:18:02
 2026-12-17,basketball_nba,e70266663a38061d0040939fdb73dfbf,Portland Trail Blazers,Indiana Pacers,108,100,ml,home,Indiana Pacers,120,0.0875,0.1593,moderate,0.7311,loss,-1.0,2026-12-18T09:18:02
 2026-12-17,americanfootball_nfl,790af233087803c297861901ffa271d7,San Francisco 49ers,Los Angeles Chargers,31,21,ml,home,Los Angeles Chargers,480,0.0809,0.4405,moderate,0.4371,loss,-1.0,2026-12-18T09:18:02
+2026-12-18,basketball_nba,29e4766ce10a58ce47c86c23243d6916,Chicago Bulls,San Antonio Spurs,111,107,ml,away,Chicago Bulls,475,0.1122,0.617,moderate,0.543,win,4.75,2026-12-19T08:58:51
+2026-12-18,basketball_nba,d635602acc416b9ef25bd0c0fa032440,Phoenix Suns,Milwaukee Bucks,119,113,ml,home,Milwaukee Bucks,215,0.1322,0.3977,strong,0.7521,loss,-1.0,2026-12-19T08:58:51
+2026-12-18,basketball_nba,ec59d150632cfc9bad431464a3499e16,Sacramento Kings,New Orleans Pelicans,123,112,ml,away,Sacramento Kings,250,0.1431,0.4663,strong,0.7528,win,2.5,2026-12-19T08:58:51
