@@ -1,0 +1,149 @@
+{
+  "generated_at": "2026-12-19T16:34:38.055034+00:00",
+  "date": "2026-12-19",
+  "odds_available": true,
+  "games": [
+    {
+      "id": "171aba127aaad3dcbe32a02fc194eb32",
+      "sport": "americanfootball_nfl",
+      "sport_label": "NFL",
+      "commence_time": "2026-12-19T22:00:00Z",
+      "home_team": "Philadelphia Eagles",
+      "away_team": "Seattle Seahawks",
+      "home_odds": 549,
+      "away_odds": -700,
+      "spread": {
+        "point": 11.5,
+        "price": -111
+      },
+      "total": {
+        "line": 39.5,
+        "over": -106,
+        "under": -114
+      },
+      "model_home_prob": 0.5798,
+      "model_away_prob": 0.4202,
+      "model_home_prob_shrunk": 0.2788,
+      "model_away_prob_shrunk": 0.7212,
+      "home_no_vig_prob": 0.1497,
+      "away_no_vig_prob": 0.8503,
+      "home_edge": 0.129,
+      "away_edge": -0.129,
+      "home_ev": 0.8091,
+      "away_ev": -0.1757,
+      "home_kelly": 0.0368,
+      "away_kelly": 0.0,
+      "best_bet": {
+        "side": "home",
+        "team": "Philadelphia Eagles",
+        "odds": 549,
+        "edge": 0.129,
+        "ev": 0.8091,
+        "strength": "strong"
+      },
+      "spread_analysis": {
+        "line": 11.5,
+        "odds": -111,
+        "model_p_home_covers": 0.6047,
+        "model_p_away_covers": 0.3953,
+        "home_edge": 0.1047,
+        "away_edge": -0.1047,
+        "home_ev": 0.1495,
+        "away_ev": -0.2486,
+        "best_ats_bet": {
+          "side": "home",
+          "team": "Philadelphia Eagles",
+          "line": 11.5,
+          "odds": -111,
+          "edge": 0.1047,
+          "ev": 0.1495,
+          "strength": "strong"
+        }
+      },
+      "justification": "Philadelphia Eagles's QB has a -0.105 EPA/attempt advantage over Seattle Seahawks (+0.241) over the last 4 weeks. Model prices Philadelphia Eagles at 58.0% \u2014 a +12.9% edge over the market.",
+      "home_injury_score": 1.2705,
+      "away_injury_score": 0.982,
+      "home_qb_injury_impact": 0,
+      "away_qb_injury_impact": 0,
+      "model_predicted_total": 43.5,
+      "totals": {
+        "market_line": 39.5,
+        "predicted_total": 43.5,
+        "p_over": 0.6084,
+        "p_under": 0.3916,
+        "market_over_nv": 0.4913,
+        "market_under_nv": 0.5087,
+        "over_edge": 0.1171,
+        "under_edge": -0.1171,
+        "over_ev": 0.1823,
+        "under_ev": -0.2649,
+        "best_ou_bet": null,
+        "picks_disabled": true,
+        "disabled_reason": "totals model MAE = 17.7 pts (Oct 17 audit); 2-11 lifetime. Disabled pending model rebuild \u2014 see predict_today.py comments."
+      }
+    },
+    {
+      "id": "784568b1df055bf7eb8780c110d5e910",
+      "sport": "americanfootball_nfl",
+      "sport_label": "NFL",
+      "commence_time": "2026-12-20T01:20:00Z",
+      "home_team": "Buffalo Bills",
+      "away_team": "Chicago Bears",
+      "home_odds": -174,
+      "away_odds": 150,
+      "spread": {
+        "point": -3.0,
+        "price": -116
+      },
+      "total": {
+        "line": 56.5,
+        "over": -105,
+        "under": -114
+      },
+      "model_home_prob": 0.6144,
+      "model_away_prob": 0.3856,
+      "model_home_prob_shrunk": 0.6138,
+      "model_away_prob_shrunk": 0.3862,
+      "home_no_vig_prob": 0.6135,
+      "away_no_vig_prob": 0.3865,
+      "home_edge": 0.0003,
+      "away_edge": -0.0003,
+      "home_ev": -0.0334,
+      "away_ev": -0.0345,
+      "home_kelly": 0.0,
+      "away_kelly": 0.0,
+      "best_bet": null,
+      "spread_analysis": {
+        "line": -3.0,
+        "odds": -116,
+        "model_p_home_covers": 0.5267,
+        "model_p_away_covers": 0.4733,
+        "home_edge": 0.0267,
+        "away_edge": -0.0267,
+        "home_ev": -0.0192,
+        "away_ev": -0.1187,
+        "best_ats_bet": null
+      },
+      "home_injury_score": 0.371,
+      "away_injury_score": 1.4072,
+      "home_qb_injury_impact": 0,
+      "away_qb_injury_impact": 0,
+      "model_predicted_total": 50.9,
+      "totals": {
+        "market_line": 56.5,
+        "predicted_total": 50.9,
+        "p_over": 0.3515,
+        "p_under": 0.6485,
+        "market_over_nv": 0.4902,
+        "market_under_nv": 0.5098,
+        "over_edge": -0.1387,
+        "under_edge": 0.1387,
+        "over_ev": -0.3138,
+        "under_ev": 0.2174,
+        "best_ou_bet": null,
+        "picks_disabled": true,
+        "disabled_reason": "totals model MAE = 17.7 pts (Oct 17 audit); 2-11 lifetime. Disabled pending model rebuild \u2014 see predict_today.py comments."
+      }
+    }
+  ]
+}
