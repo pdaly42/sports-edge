@@ -2037,13 +2037,16 @@ season,week,team,full_name,position,report_status
 2026,15,HOU,Marlin Klein,TE,Out
 2026,15,IND,Arden Key,DE,Out
 2026,15,IND,Andrew Ogletree,TE,Out
-2026,15,IND,Micheal Clemons,DE,Questionable
 2026,15,IND,Will Mallory,TE,Out
-2026,15,IND,Justin Walley,CB,Questionable
 2026,15,IND,Johnathan Edwards,CB,Questionable
 2026,15,JAX,Trevor Lawrence,QB,Out
 2026,15,JAX,Kaevon Merriweather,S,Questionable
 2026,15,JAX,Jalen McLeod,LB,Out
+2026,15,KC,L'Jarius Sneed,CB,Questionable
+2026,15,KC,Jaylon Moore,T,Questionable
+2026,15,KC,Jeffrey Bassa,LB,Questionable
+2026,15,KC,Omarr Norman-Lott,DT,Questionable
+2026,15,KC,Bryson Eason,DT,Questionable
 2026,15,LA,Myles Garrett,LB,Questionable
 2026,15,LA,Josh Wallace,CB,Out
 2026,15,LA,Omar Speights,LB,Out
@@ -2062,6 +2065,11 @@ season,week,team,full_name,position,report_status
 2026,15,MIA,Ollie Gordon II,RB,Questionable
 2026,15,MIA,Trey Moore,LB,Questionable
 2026,15,MIN,T.J. Hockenson,TE,Questionable
+2026,15,NE,Tommy DeVito,QB,Questionable
+2026,15,NE,DeMario Douglas,WR,Questionable
+2026,15,NE,Drake Maye,QB,Out
+2026,15,NE,TreVeyon Henderson,RB,Questionable
+2026,15,NE,Caleb Lomu,T,Out
 2026,15,NO,Kaden Elliss,LB,Questionable
 2026,15,NO,Pete Werner,LB,Out
 2026,15,NO,Martin Emerson,CB,Out
