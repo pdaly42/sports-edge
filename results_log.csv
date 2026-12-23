@@ -398,3 +398,4 @@ date,sport,game_id,away_team,home_team,away_score,home_score,pick_type,side,team
 2026-12-20,americanfootball_nfl,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,35,14,ml,home,Arizona Cardinals,194,0.0826,0.217,moderate,0.6068,loss,-1.0,2026-12-21T10:16:03
 2026-12-21,americanfootball_nfl,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,23,20,ml,away,New England Patriots,540,0.1327,0.8322,strong,0.5959,win,5.4,2026-12-22T09:56:38
 2026-12-21,americanfootball_nfl,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,23,20,ats,ats-away,New England Patriots +10.5,-110,0.0846,0.1161,strong,0.5846,win,0.9091,2026-12-22T09:56:38
+2026-12-22,americanfootball_ncaaf,d677fdea16b36a6b8db435d9decff508,Arizona State Sun Devils,Washington Huskies,23,41,ats,ats-home,Washington Huskies -9.5,-115,0.0583,0.0438,moderate,0.5583,win,0.8696,2026-12-23T09:42:57
