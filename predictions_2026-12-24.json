@@ -1,0 +1,86 @@
+{
+  "generated_at": "2026-12-24T19:21:46.323807+00:00",
+  "date": "2026-12-24",
+  "odds_available": true,
+  "games": [
+    {
+      "id": "3f226ec5402c6ec4d84a59be80c2fa67",
+      "sport": "americanfootball_nfl",
+      "sport_label": "NFL",
+      "commence_time": "2026-12-25T01:15:00Z",
+      "home_team": "Philadelphia Eagles",
+      "away_team": "Houston Texans",
+      "home_odds": 260,
+      "away_odds": -295,
+      "spread": {
+        "point": 6.5,
+        "price": -111
+      },
+      "total": {
+        "line": 35.5,
+        "over": -115,
+        "under": -104
+      },
+      "model_home_prob": 0.548,
+      "model_away_prob": 0.452,
+      "model_home_prob_shrunk": 0.3542,
+      "model_away_prob_shrunk": 0.6458,
+      "home_no_vig_prob": 0.2711,
+      "away_no_vig_prob": 0.7289,
+      "home_edge": 0.0831,
+      "away_edge": -0.0831,
+      "home_ev": 0.275,
+      "away_ev": -0.1352,
+      "home_kelly": 0.0264,
+      "away_kelly": 0.0,
+      "best_bet": {
+        "side": "home",
+        "team": "Philadelphia Eagles",
+        "odds": 260,
+        "edge": 0.0831,
+        "ev": 0.275,
+        "strength": "moderate"
+      },
+      "spread_analysis": {
+        "line": 6.5,
+        "odds": -111,
+        "model_p_home_covers": 0.5428,
+        "model_p_away_covers": 0.4572,
+        "home_edge": 0.0428,
+        "away_edge": -0.0428,
+        "home_ev": 0.0318,
+        "away_ev": -0.1309,
+        "best_ats_bet": {
+          "side": "home",
+          "team": "Philadelphia Eagles",
+          "line": 6.5,
+          "odds": -111,
+          "edge": 0.0428,
+          "ev": 0.0318,
+          "strength": "moderate"
+        }
+      },
+      "justification": "Note: Philadelphia Eagles's QB is also injured (impact 1.00) \u2014 edge may be reduced. Philadelphia Eagles's QB has a -0.182 EPA/attempt advantage over Houston Texans (+0.096) over the last 4 weeks. Houston Texans are dealing with significant non-QB injuries (score 1.1).",
+      "home_injury_score": 1.5348,
+      "away_injury_score": 1.093,
+      "home_qb_injury_impact": 1.0,
+      "away_qb_injury_impact": 0,
+      "model_predicted_total": 48.4,
+      "totals": {
+        "market_line": 35.5,
+        "predicted_total": 48.4,
+        "p_over": 0.8027,
+        "p_under": 0.1973,
+        "market_over_nv": 0.512,
+        "market_under_nv": 0.488,
+        "over_edge": 0.2907,
+        "under_edge": -0.2907,
+        "over_ev": 0.5007,
+        "under_ev": -0.613,
+        "best_ou_bet": null,
+        "picks_disabled": true,
+        "disabled_reason": "totals model MAE = 17.7 pts (Oct 17 audit); 2-11 lifetime. Disabled pending model rebuild \u2014 see predict_today.py comments."
+      }
+    }
+  ]
+}
