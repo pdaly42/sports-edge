@@ -403,3 +403,4 @@ date,sport,game_id,away_team,home_team,away_score,home_score,pick_type,side,team
 2026-12-23,basketball_nba,7ad4333a30fe80a84de777d5dd36bf15,Dallas Mavericks,Sacramento Kings,117,111,ml,home,Sacramento Kings,242,0.0841,0.256,moderate,0.5635,loss,-1.0,2026-12-24T09:58:20
 2026-12-24,americanfootball_nfl,3f226ec5402c6ec4d84a59be80c2fa67,Houston Texans,Philadelphia Eagles,17,13,ml,home,Philadelphia Eagles,260,0.0831,0.275,moderate,0.548,loss,-1.0,2026-12-25T10:01:42
 2026-12-24,americanfootball_nfl,3f226ec5402c6ec4d84a59be80c2fa67,Houston Texans,Philadelphia Eagles,17,13,ats,ats-home,Philadelphia Eagles +6.5,-111,0.0428,0.0318,moderate,0.5428,win,0.9009,2026-12-25T10:01:42
+2026-12-25,basketball_nba,a6555e8b7252dfb32f1817fc8c59ad83,San Antonio Spurs,New York Knicks,93,91,ml,home,New York Knicks,400,0.181,0.8609,strong,0.7945,loss,-1.0,2026-12-26T09:35:18
