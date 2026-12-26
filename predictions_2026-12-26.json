@@ -1,0 +1,133 @@
+{
+  "generated_at": "2026-12-26T17:22:43.711319+00:00",
+  "date": "2026-12-26",
+  "odds_available": true,
+  "games": [
+    {
+      "id": "ca8982dccb6c3ae01525800317287f02",
+      "sport": "americanfootball_nfl",
+      "sport_label": "NFL",
+      "commence_time": "2026-12-26T21:30:00Z",
+      "home_team": "Indianapolis Colts",
+      "away_team": "Cincinnati Bengals",
+      "home_odds": 400,
+      "away_odds": -465,
+      "spread": {
+        "point": 9.5,
+        "price": -112
+      },
+      "total": {
+        "line": 54.5,
+        "over": -106,
+        "under": -113
+      },
+      "model_home_prob": 0.361,
+      "model_away_prob": 0.639,
+      "model_home_prob_shrunk": 0.2452,
+      "model_away_prob_shrunk": 0.7548,
+      "home_no_vig_prob": 0.1955,
+      "away_no_vig_prob": 0.8045,
+      "home_edge": 0.0496,
+      "away_edge": -0.0496,
+      "home_ev": 0.2258,
+      "away_ev": -0.0828,
+      "home_kelly": 0.0141,
+      "away_kelly": 0.0,
+      "best_bet": null,
+      "spread_analysis": {
+        "line": 9.5,
+        "odds": -112,
+        "model_p_home_covers": 0.5056,
+        "model_p_away_covers": 0.4944,
+        "home_edge": 0.0056,
+        "away_edge": -0.0056,
+        "home_ev": -0.043,
+        "away_ev": -0.0642,
+        "best_ats_bet": null
+      },
+      "home_injury_score": 0.3,
+      "away_injury_score": 1.1496,
+      "home_qb_injury_impact": 0,
+      "away_qb_injury_impact": 0,
+      "model_predicted_total": 54.1,
+      "totals": {
+        "market_line": 54.5,
+        "predicted_total": 54.1,
+        "p_over": 0.4907,
+        "p_under": 0.5093,
+        "market_over_nv": 0.4924,
+        "market_under_nv": 0.5076,
+        "over_edge": -0.0017,
+        "under_edge": 0.0017,
+        "over_ev": -0.0464,
+        "under_ev": -0.04,
+        "best_ou_bet": null,
+        "picks_disabled": true,
+        "disabled_reason": "totals model MAE = 17.7 pts (Oct 17 audit); 2-11 lifetime. Disabled pending model rebuild \u2014 see predict_today.py comments."
+      }
+    },
+    {
+      "id": "cf5cefa5556bcd0156bd394171ef6c8e",
+      "sport": "americanfootball_nfl",
+      "sport_label": "NFL",
+      "commence_time": "2026-12-27T01:00:00Z",
+      "home_team": "Minnesota Vikings",
+      "away_team": "Washington Commanders",
+      "home_odds": -330,
+      "away_odds": 280,
+      "spread": {
+        "point": -7.0,
+        "price": -114
+      },
+      "total": {
+        "line": 42.5,
+        "over": -117,
+        "under": -103
+      },
+      "model_home_prob": 0.5754,
+      "model_away_prob": 0.4246,
+      "model_home_prob_shrunk": 0.6939,
+      "model_away_prob_shrunk": 0.3061,
+      "home_no_vig_prob": 0.7447,
+      "away_no_vig_prob": 0.2553,
+      "home_edge": -0.0508,
+      "away_edge": 0.0508,
+      "home_ev": -0.0959,
+      "away_ev": 0.1633,
+      "home_kelly": 0.0,
+      "away_kelly": 0.0146,
+      "best_bet": null,
+      "spread_analysis": {
+        "line": -7.0,
+        "odds": -114,
+        "model_p_home_covers": 0.4954,
+        "model_p_away_covers": 0.5046,
+        "home_edge": -0.0046,
+        "away_edge": 0.0046,
+        "home_ev": -0.07,
+        "away_ev": -0.0528,
+        "best_ats_bet": null
+      },
+      "home_injury_score": 0.645,
+      "away_injury_score": 0.991,
+      "home_qb_injury_impact": 0,
+      "away_qb_injury_impact": 0,
+      "model_predicted_total": 41.0,
+      "totals": {
+        "market_line": 42.5,
+        "predicted_total": 41.0,
+        "p_over": 0.4611,
+        "p_under": 0.5389,
+        "market_over_nv": 0.5152,
+        "market_under_nv": 0.4848,
+        "over_edge": -0.0541,
+        "under_edge": 0.0541,
+        "over_ev": -0.1449,
+        "under_ev": 0.0622,
+        "best_ou_bet": null,
+        "picks_disabled": true,
+        "disabled_reason": "totals model MAE = 17.7 pts (Oct 17 audit); 2-11 lifetime. Disabled pending model rebuild \u2014 see predict_today.py comments."
+      }
+    }
+  ]
+}
