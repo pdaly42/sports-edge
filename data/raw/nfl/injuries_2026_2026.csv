@@ -2128,6 +2128,7 @@ season,week,team,full_name,position,report_status
 2026,16,ATL,Bijan Robinson,RB,Out
 2026,16,ATL,Billy Bowman Jr.,CB,Out
 2026,16,BAL,Marlon Humphrey,CB,Questionable
+2026,16,BAL,Jaylinn Hawkins,S,Out
 2026,16,BAL,Kyle Hamilton,S,Questionable
 2026,16,BAL,Nate Wiggins,CB,Doubtful
 2026,16,BAL,Bilhal Kone,CB,Questionable
@@ -2159,7 +2160,6 @@ season,week,team,full_name,position,report_status
 2026,16,CIN,Cedric Johnson,DE,Out
 2026,16,CIN,Colbie Young,WR,Questionable
 2026,16,CLE,Tytus Howard,T,Questionable
-2026,16,CLE,Quincy Williams,LB,Questionable
 2026,16,CLE,Tyson Campbell,CB,Out
 2026,16,CLE,Mike Hall Jr.,DT,Out
 2026,16,DAL,Tyler Goodson,RB,Questionable
@@ -2169,6 +2169,14 @@ season,week,team,full_name,position,report_status
 2026,16,DEN,Mike McGlinchey,T,Questionable
 2026,16,DEN,Malcolm Roach,DT,Questionable
 2026,16,DEN,Jonathon Cooper,LB,Out
+2026,16,DET,Amon-Ra St. Brown,WR,Questionable
+2026,16,DET,Isiah Pacheco,RB,Questionable
+2026,16,DET,Devin Cochran,T,Questionable
+2026,16,DET,Trevor Nowaske,LB,Questionable
+2026,16,DET,Tyler Lacy,DE,Questionable
+2026,16,DET,Giovanni Manu,T,Out
+2026,16,DET,Thomas Harper,S,Out
+2026,16,DET,Blake Miller,T,Out
 2026,16,GB,Kamal Hadden,CB,Out
 2026,16,GB,Collin Oliver,LB,Out
 2026,16,GB,Warren Brinson,DT,Questionable
@@ -2209,13 +2217,19 @@ season,week,team,full_name,position,report_status
 2026,16,NE,Reggie Gilliam,FB,Out
 2026,16,NE,Rhamondre Stevenson,RB,Questionable
 2026,16,NE,Tommy DeVito,QB,Questionable
+2026,16,NE,Christian Gonzalez,CB,Questionable
 2026,16,NE,Drake Maye,QB,Out
 2026,16,NE,TreVeyon Henderson,RB,Out
 2026,16,NO,Anfernee Jennings,LB,Out
 2026,16,NO,Martin Emerson,CB,Out
+2026,16,NO,Vernon Broughton,DT,Questionable
 2026,16,NO,Tyler Shough,QB,Out
 2026,16,NO,Barion Brown,WR,Out
-2026,16,NYJ,Dylan Parham,G,Questionable
+2026,16,NYG,Jon Runyan,G,Out
+2026,16,NYG,Darnell Mooney,WR,Out
+2026,16,NYG,Paulson Adebo,CB,Out
+2026,16,NYG,Deonte Banks,CB,Out
+2026,16,NYJ,Dylan Parham,G,Doubtful
 2026,16,NYJ,Jeremy Ruckert,TE,Questionable
 2026,16,NYJ,Tyler Baron,DE,Out
 2026,16,NYJ,David Bailey,DE,Questionable
@@ -2229,11 +2243,9 @@ season,week,team,full_name,position,report_status
 2026,16,PHI,Joe Milton III,QB,Out
 2026,16,PHI,Will Shipley,RB,Out
 2026,16,PHI,Darius Cooper,WR,Out
-2026,16,PIT,Chris Boswell,K,Questionable
 2026,16,PIT,Mason Rudolph,QB,Out
 2026,16,PIT,Sean Murphy-Bunting,CB,Out
-2026,16,PIT,Pat Freiermuth,TE,Questionable
-2026,16,PIT,Nick Herbig,LB,Questionable
+2026,16,PIT,Pat Freiermuth,TE,Out
 2026,16,PIT,Mason McCormick,G,Out
 2026,16,PIT,Donte Kent,CB,Out
 2026,16,SEA,Josh Jobe,CB,Out
