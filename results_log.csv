@@ -406,3 +406,6 @@ date,sport,game_id,away_team,home_team,away_score,home_score,pick_type,side,team
 2026-12-25,basketball_nba,a6555e8b7252dfb32f1817fc8c59ad83,San Antonio Spurs,New York Knicks,93,91,ml,home,New York Knicks,400,0.181,0.8609,strong,0.7945,loss,-1.0,2026-12-26T09:35:18
 2026-12-26,basketball_nba,3301eda55963f5f3b07831c63daf38c8,Detroit Pistons,Chicago Bulls,115,106,ml,home,Chicago Bulls,156,0.105,0.2307,moderate,0.7258,loss,-1.0,2026-12-27T09:57:26
 2026-12-26,americanfootball_ncaaf,91cd365f6b05c2b79cfade8a41549b89,Minnesota Golden Gophers,UCF Knights,3,24,ats,ats-home,UCF Knights -3.5,-114,0.0859,0.0998,strong,0.5859,win,0.8772,2026-12-27T09:57:26
+2026-12-27,americanfootball_nfl,669a7b568c2a64f9a136dadb0eda1da8,New England Patriots,New York Jets,0,34,ats,ats-away,New England Patriots +7.5,-106,0.0759,0.1192,strong,0.5759,loss,-1.0,2026-12-28T11:00:23
+2026-12-27,americanfootball_nfl,29425f5c68826d615277cf9be2b82e00,Tennessee Titans,Las Vegas Raiders,10,16,ats,ats-away,Tennessee Titans +3.0,-107,0.0459,0.0561,moderate,0.5459,loss,-1.0,2026-12-28T11:00:23
+2026-12-27,americanfootball_nfl,b1c4ec04c3398a9efa25492000858384,Jacksonville Jaguars,Dallas Cowboys,30,24,ats,ats-away,Jacksonville Jaguars -3.0,-102,0.0469,0.0831,moderate,0.5469,win,0.9804,2026-12-28T11:00:23
