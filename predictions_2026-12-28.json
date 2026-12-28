@@ -1,0 +1,267 @@
+{
+  "generated_at": "2026-12-28T23:09:53.319250+00:00",
+  "date": "2026-12-28",
+  "odds_available": true,
+  "games": [
+    {
+      "id": "ceaad85f17bd8cb38c3d891b53f18dc7",
+      "sport": "basketball_nba",
+      "sport_label": "NBA",
+      "commence_time": "2026-12-29T00:40:00Z",
+      "home_team": "Toronto Raptors",
+      "away_team": "New Orleans Pelicans",
+      "home_odds": -175,
+      "away_odds": 158,
+      "spread": {
+        "point": -4.5,
+        "price": -110
+      },
+      "total": {
+        "line": 222.5,
+        "over": -110,
+        "under": -110
+      },
+      "model_home_prob": 0.7691,
+      "model_away_prob": 0.2309,
+      "model_home_prob_shrunk": 0.6658,
+      "model_away_prob_shrunk": 0.3342,
+      "home_no_vig_prob": 0.6215,
+      "away_no_vig_prob": 0.3785,
+      "home_edge": 0.0443,
+      "away_edge": -0.0443,
+      "home_ev": 0.0462,
+      "away_ev": -0.1377,
+      "home_kelly": 0.0202,
+      "away_kelly": 0.0,
+      "best_bet": null
+    },
+    {
+      "id": "c8af0d9a043ca46ba977a5446546b950",
+      "sport": "basketball_nba",
+      "sport_label": "NBA",
+      "commence_time": "2026-12-29T01:10:00Z",
+      "home_team": "Boston Celtics",
+      "away_team": "Cleveland Cavaliers",
+      "home_odds": -375,
+      "away_odds": 320,
+      "spread": {
+        "point": -9.5,
+        "price": -115
+      },
+      "total": {
+        "line": 222.5,
+        "over": -115,
+        "under": -105
+      },
+      "model_home_prob": 0.7291,
+      "model_away_prob": 0.2709,
+      "model_home_prob_shrunk": 0.7565,
+      "model_away_prob_shrunk": 0.2435,
+      "home_no_vig_prob": 0.7683,
+      "away_no_vig_prob": 0.2317,
+      "home_edge": -0.0118,
+      "away_edge": 0.0118,
+      "home_ev": -0.0417,
+      "away_ev": 0.0226,
+      "home_kelly": 0.0,
+      "away_kelly": 0.0018,
+      "best_bet": null
+    },
+    {
+      "id": "df23cf6e2b3e81783be2f4e3a763b484",
+      "sport": "basketball_nba",
+      "sport_label": "NBA",
+      "commence_time": "2026-12-29T02:10:00Z",
+      "home_team": "Phoenix Suns",
+      "away_team": "Golden State Warriors",
+      "home_odds": -350,
+      "away_odds": 300,
+      "spread": {
+        "point": -9.5,
+        "price": -106
+      },
+      "total": {
+        "line": 219.5,
+        "over": -110,
+        "under": -110
+      },
+      "model_home_prob": 0.5265,
+      "model_away_prob": 0.4735,
+      "model_home_prob_shrunk": 0.6877,
+      "model_away_prob_shrunk": 0.3123,
+      "home_no_vig_prob": 0.7568,
+      "away_no_vig_prob": 0.2432,
+      "home_edge": -0.0691,
+      "away_edge": 0.0691,
+      "home_ev": -0.1158,
+      "away_ev": 0.2493,
+      "home_kelly": 0.0,
+      "away_kelly": 0.0208,
+      "best_bet": null
+    },
+    {
+      "id": "0089ab0a60332be8537d525b8b1f2d65",
+      "sport": "basketball_nba",
+      "sport_label": "NBA",
+      "commence_time": "2026-12-29T03:40:00Z",
+      "home_team": "Denver Nuggets",
+      "away_team": "Minnesota Timberwolves",
+      "home_odds": -228,
+      "away_odds": 205,
+      "spread": {
+        "point": -6.5,
+        "price": -106
+      },
+      "total": {
+        "line": 229.5,
+        "over": -115,
+        "under": -105
+      },
+      "model_home_prob": 0.5177,
+      "model_away_prob": 0.4823,
+      "model_home_prob_shrunk": 0.631,
+      "model_away_prob_shrunk": 0.369,
+      "home_no_vig_prob": 0.6795,
+      "away_no_vig_prob": 0.3205,
+      "home_edge": -0.0485,
+      "away_edge": 0.0485,
+      "home_ev": -0.0923,
+      "away_ev": 0.1256,
+      "home_kelly": 0.0,
+      "away_kelly": 0.0153,
+      "best_bet": null
+    },
+    {
+      "id": "ca92c191ebf7361ea56f9bbc09a5f51b",
+      "sport": "americanfootball_nfl",
+      "sport_label": "NFL",
+      "commence_time": "2026-12-29T01:15:00Z",
+      "home_team": "Detroit Lions",
+      "away_team": "New York Giants",
+      "home_odds": -324,
+      "away_odds": 280,
+      "spread": {
+        "point": -7.0,
+        "price": -114
+      },
+      "total": {
+        "line": 50.5,
+        "over": -117,
+        "under": -103
+      },
+      "model_home_prob": 0.4426,
+      "model_away_prob": 0.5574,
+      "model_home_prob_shrunk": 0.6535,
+      "model_away_prob_shrunk": 0.3465,
+      "home_no_vig_prob": 0.7438,
+      "away_no_vig_prob": 0.2562,
+      "home_edge": -0.0904,
+      "away_edge": 0.0904,
+      "home_ev": -0.1448,
+      "away_ev": 0.3168,
+      "home_kelly": 0.0,
+      "away_kelly": 0.0283,
+      "best_bet": {
+        "side": "away",
+        "team": "New York Giants",
+        "odds": 280,
+        "edge": 0.0904,
+        "ev": 0.3168,
+        "strength": "moderate"
+      },
+      "spread_analysis": {
+        "line": -7.0,
+        "odds": -114,
+        "model_p_home_covers": 0.4508,
+        "model_p_away_covers": 0.5492,
+        "home_edge": -0.0492,
+        "away_edge": 0.0492,
+        "home_ev": -0.1538,
+        "away_ev": 0.031,
+        "best_ats_bet": {
+          "side": "away",
+          "team": "New York Giants",
+          "line": 7.0,
+          "odds": -114,
+          "edge": 0.0492,
+          "ev": 0.031,
+          "strength": "moderate"
+        }
+      },
+      "justification": "New York Giants's QB has a +0.033 EPA/attempt advantage over Detroit Lions (+0.198) over the last 4 weeks. Detroit Lions are dealing with significant non-QB injuries (score 1.3). Model prices New York Giants at 55.7% \u2014 a +9.0% edge over the market.",
+      "home_injury_score": 1.3299,
+      "away_injury_score": 1.08,
+      "home_qb_injury_impact": 0,
+      "away_qb_injury_impact": 0,
+      "model_predicted_total": 53.1,
+      "totals": {
+        "market_line": 50.5,
+        "predicted_total": 53.1,
+        "p_over": 0.5666,
+        "p_under": 0.4334,
+        "market_over_nv": 0.5152,
+        "market_under_nv": 0.4848,
+        "over_edge": 0.0514,
+        "under_edge": -0.0514,
+        "over_ev": 0.0509,
+        "under_ev": -0.1459,
+        "best_ou_bet": null,
+        "picks_disabled": true,
+        "disabled_reason": "totals model MAE = 17.7 pts (Oct 17 audit); 2-11 lifetime. Disabled pending model rebuild \u2014 see predict_today.py comments."
+      }
+    },
+    {
+      "id": "300f25965fc41a09de342864c6acebca",
+      "sport": "americanfootball_ncaaf",
+      "sport_label": "CFB",
+      "commence_time": "2026-12-28T22:12:47Z",
+      "home_team": "Arizona Wildcats",
+      "away_team": "Duke Blue Devils",
+      "home_odds": -235,
+      "away_odds": 198,
+      "spread": {
+        "point": -4.5,
+        "price": -110
+      },
+      "total": {
+        "line": 34.5,
+        "over": -102,
+        "under": -130
+      },
+      "model_home_prob": 0.7967,
+      "model_away_prob": 0.2033,
+      "model_home_prob_shrunk": 0.7125,
+      "model_away_prob_shrunk": 0.2875,
+      "home_no_vig_prob": 0.6764,
+      "away_no_vig_prob": 0.3236,
+      "home_edge": 0.0361,
+      "away_edge": -0.0361,
+      "home_ev": 0.0157,
+      "away_ev": -0.1433,
+      "home_kelly": 0.0092,
+      "away_kelly": 0.0,
+      "best_bet": null,
+      "spread_analysis": {
+        "line": -4.5,
+        "odds": -110,
+        "model_p_home_covers": 0.6133,
+        "model_p_away_covers": 0.3867,
+        "home_edge": 0.1133,
+        "away_edge": -0.1133,
+        "home_ev": 0.1708,
+        "away_ev": -0.2618,
+        "best_ats_bet": {
+          "side": "home",
+          "team": "Arizona Wildcats",
+          "line": -4.5,
+          "odds": -110,
+          "edge": 0.1133,
+          "ev": 0.1708,
+          "strength": "strong"
+        }
+      },
+      "home_ranked": true,
+      "away_ranked": false
+    }
+  ]
+}
