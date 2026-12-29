@@ -409,3 +409,6 @@ date,sport,game_id,away_team,home_team,away_score,home_score,pick_type,side,team
 2026-12-27,americanfootball_nfl,669a7b568c2a64f9a136dadb0eda1da8,New England Patriots,New York Jets,0,34,ats,ats-away,New England Patriots +7.5,-106,0.0759,0.1192,strong,0.5759,loss,-1.0,2026-12-28T11:00:23
 2026-12-27,americanfootball_nfl,29425f5c68826d615277cf9be2b82e00,Tennessee Titans,Las Vegas Raiders,10,16,ats,ats-away,Tennessee Titans +3.0,-107,0.0459,0.0561,moderate,0.5459,loss,-1.0,2026-12-28T11:00:23
 2026-12-27,americanfootball_nfl,b1c4ec04c3398a9efa25492000858384,Jacksonville Jaguars,Dallas Cowboys,30,24,ats,ats-away,Jacksonville Jaguars -3.0,-102,0.0469,0.0831,moderate,0.5469,win,0.9804,2026-12-28T11:00:23
+2026-12-28,americanfootball_nfl,ca92c191ebf7361ea56f9bbc09a5f51b,New York Giants,Detroit Lions,10,17,ml,away,New York Giants,280,0.0904,0.3168,moderate,0.5574,loss,-1.0,2026-12-29T10:37:51
+2026-12-28,americanfootball_nfl,ca92c191ebf7361ea56f9bbc09a5f51b,New York Giants,Detroit Lions,10,17,ats,ats-away,New York Giants +7.0,-114,0.0492,0.031,moderate,0.5492,push,0.0,2026-12-29T10:37:51
+2026-12-28,americanfootball_ncaaf,300f25965fc41a09de342864c6acebca,Duke Blue Devils,Arizona Wildcats,14,24,ats,ats-home,Arizona Wildcats -4.5,-110,0.1133,0.1708,strong,0.6133,win,0.9091,2026-12-29T10:37:51
