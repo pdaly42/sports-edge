@@ -1,0 +1,410 @@
+{
+  "generated_at": "2026-12-29T20:35:54.789433+00:00",
+  "date": "2026-12-29",
+  "odds_available": true,
+  "games": [
+    {
+      "id": "4e44986e2a5932d1265491ca01915564",
+      "sport": "basketball_nba",
+      "sport_label": "NBA",
+      "commence_time": "2026-12-30T00:10:00Z",
+      "home_team": "Atlanta Hawks",
+      "away_team": "Chicago Bulls",
+      "home_odds": -210,
+      "away_odds": 180,
+      "spread": {
+        "point": -5.5,
+        "price": -110
+      },
+      "total": {
+        "line": 233.5,
+        "over": -110,
+        "under": -110
+      },
+      "model_home_prob": 0.3748,
+      "model_away_prob": 0.6252,
+      "model_home_prob_shrunk": 0.5708,
+      "model_away_prob_shrunk": 0.4292,
+      "home_no_vig_prob": 0.6548,
+      "away_no_vig_prob": 0.3452,
+      "home_edge": -0.084,
+      "away_edge": 0.084,
+      "home_ev": -0.1574,
+      "away_ev": 0.2018,
+      "home_kelly": 0.0,
+      "away_kelly": 0.028,
+      "best_bet": null,
+      "justification": "Chicago Bulls's avg point differential is +4.7 vs Atlanta Hawks's +2.0 over the last 10 games. Model prices Chicago Bulls at 62.5% \u2014 a +8.4% edge over the market line."
+    },
+    {
+      "id": "e8c2d04da871e5407475648c46072552",
+      "sport": "basketball_nba",
+      "sport_label": "NBA",
+      "commence_time": "2026-12-30T00:10:00Z",
+      "home_team": "Charlotte Hornets",
+      "away_team": "Orlando Magic",
+      "home_odds": -112,
+      "away_odds": -101,
+      "spread": {
+        "point": -1.5,
+        "price": -105
+      },
+      "total": {
+        "line": 202.5,
+        "over": -114,
+        "under": -106
+      },
+      "model_home_prob": 0.3887,
+      "model_away_prob": 0.6113,
+      "model_home_prob_shrunk": 0.4754,
+      "model_away_prob_shrunk": 0.5246,
+      "home_no_vig_prob": 0.5125,
+      "away_no_vig_prob": 0.4875,
+      "home_edge": -0.0371,
+      "away_edge": 0.0371,
+      "home_ev": -0.1002,
+      "away_ev": 0.0441,
+      "home_kelly": 0.0,
+      "away_kelly": 0.0111,
+      "best_bet": null
+    },
+    {
+      "id": "0282962cfa784857a9b7ca32edb5a172",
+      "sport": "basketball_nba",
+      "sport_label": "NBA",
+      "commence_time": "2026-12-30T00:10:00Z",
+      "home_team": "Indiana Pacers",
+      "away_team": "Los Angeles Clippers",
+      "home_odds": -350,
+      "away_odds": 320,
+      "spread": {
+        "point": -9.5,
+        "price": -110
+      },
+      "total": {
+        "line": 221.5,
+        "over": -110,
+        "under": -110
+      },
+      "model_home_prob": 0.5962,
+      "model_away_prob": 0.4038,
+      "model_home_prob_shrunk": 0.7148,
+      "model_away_prob_shrunk": 0.2852,
+      "home_no_vig_prob": 0.7656,
+      "away_no_vig_prob": 0.2344,
+      "home_edge": -0.0508,
+      "away_edge": 0.0508,
+      "home_ev": -0.081,
+      "away_ev": 0.1979,
+      "home_kelly": 0.0,
+      "away_kelly": 0.0155,
+      "best_bet": null
+    },
+    {
+      "id": "b219621a6cfcc507d0aaf8290c2600e0",
+      "sport": "basketball_nba",
+      "sport_label": "NBA",
+      "commence_time": "2026-12-30T01:10:00Z",
+      "home_team": "Dallas Mavericks",
+      "away_team": "Miami Heat",
+      "home_odds": 108,
+      "away_odds": -122,
+      "spread": {
+        "point": 1.5,
+        "price": -105
+      },
+      "total": {
+        "line": 230.5,
+        "over": -108,
+        "under": -112
+      },
+      "model_home_prob": 0.335,
+      "model_away_prob": 0.665,
+      "model_home_prob_shrunk": 0.4271,
+      "model_away_prob_shrunk": 0.5729,
+      "home_no_vig_prob": 0.4666,
+      "away_no_vig_prob": 0.5334,
+      "home_edge": -0.0395,
+      "away_edge": 0.0395,
+      "home_ev": -0.1116,
+      "away_ev": 0.0424,
+      "home_kelly": 0.0,
+      "away_kelly": 0.0129,
+      "best_bet": null
+    },
+    {
+      "id": "0fbfb5212bfa372cab98c23f8177d015",
+      "sport": "basketball_nba",
+      "sport_label": "NBA",
+      "commence_time": "2026-12-30T01:10:00Z",
+      "home_team": "Memphis Grizzlies",
+      "away_team": "San Antonio Spurs",
+      "home_odds": 156,
+      "away_odds": -173,
+      "spread": {
+        "point": 4.5,
+        "price": -110
+      },
+      "total": {
+        "line": 218.5,
+        "over": -110,
+        "under": -110
+      },
+      "model_home_prob": 0.7072,
+      "model_away_prob": 0.2928,
+      "model_home_prob_shrunk": 0.4791,
+      "model_away_prob_shrunk": 0.5209,
+      "home_no_vig_prob": 0.3813,
+      "away_no_vig_prob": 0.6187,
+      "home_edge": 0.0978,
+      "away_edge": -0.0978,
+      "home_ev": 0.2265,
+      "away_ev": -0.178,
+      "home_kelly": 0.0363,
+      "away_kelly": 0.0,
+      "best_bet": {
+        "side": "home",
+        "team": "Memphis Grizzlies",
+        "odds": 156,
+        "edge": 0.0978,
+        "ev": 0.2265,
+        "strength": "moderate"
+      },
+      "justification": "Memphis Grizzlies's avg point differential is -2.6 vs San Antonio Spurs's -9.7 over the last 10 games. Model prices Memphis Grizzlies at 70.7% \u2014 a +9.8% edge over the market line."
+    },
+    {
+      "id": "0e023bf1f7ff2a61820cef4bd15c82ba",
+      "sport": "basketball_nba",
+      "sport_label": "NBA",
+      "commence_time": "2026-12-30T01:10:00Z",
+      "home_team": "Oklahoma City Thunder",
+      "away_team": "Milwaukee Bucks",
+      "home_odds": -620,
+      "away_odds": 490,
+      "spread": {
+        "point": -12.5,
+        "price": -115
+      },
+      "total": {
+        "line": 226.5,
+        "over": -108,
+        "under": -112
+      },
+      "model_home_prob": 0.6943,
+      "model_away_prob": 0.3057,
+      "model_home_prob_shrunk": 0.7932,
+      "model_away_prob_shrunk": 0.2068,
+      "home_no_vig_prob": 0.8355,
+      "away_no_vig_prob": 0.1645,
+      "home_edge": -0.0424,
+      "away_edge": 0.0424,
+      "home_ev": -0.0789,
+      "away_ev": 0.2203,
+      "home_kelly": 0.0,
+      "away_kelly": 0.0112,
+      "best_bet": null
+    },
+    {
+      "id": "aac71b496263ce2637259cbac589d7bd",
+      "sport": "basketball_nba",
+      "sport_label": "NBA",
+      "commence_time": "2026-12-30T03:10:00Z",
+      "home_team": "Portland Trail Blazers",
+      "away_team": "Brooklyn Nets",
+      "home_odds": -370,
+      "away_odds": 296,
+      "spread": {
+        "point": -8.5,
+        "price": -118
+      },
+      "total": {
+        "line": 222.5,
+        "over": -114,
+        "under": -106
+      },
+      "model_home_prob": 0.699,
+      "model_away_prob": 0.301,
+      "model_home_prob_shrunk": 0.7397,
+      "model_away_prob_shrunk": 0.2603,
+      "home_no_vig_prob": 0.7571,
+      "away_no_vig_prob": 0.2429,
+      "home_edge": -0.0174,
+      "away_edge": 0.0174,
+      "home_ev": -0.0604,
+      "away_ev": 0.0308,
+      "home_kelly": 0.0,
+      "away_kelly": 0.0026,
+      "best_bet": null
+    },
+    {
+      "id": "c8bd3a929fd86a39fe412323fdc811af",
+      "sport": "basketball_nba",
+      "sport_label": "NBA",
+      "commence_time": "2026-12-30T03:10:00Z",
+      "home_team": "Sacramento Kings",
+      "away_team": "Philadelphia 76ers",
+      "home_odds": 313,
+      "away_odds": -360,
+      "spread": {
+        "point": 9.5,
+        "price": -112
+      },
+      "total": {
+        "line": 228.5,
+        "over": -113,
+        "under": -107
+      },
+      "model_home_prob": 0.7128,
+      "model_away_prob": 0.2872,
+      "model_home_prob_shrunk": 0.3792,
+      "model_away_prob_shrunk": 0.6208,
+      "home_no_vig_prob": 0.2363,
+      "away_no_vig_prob": 0.7637,
+      "home_edge": 0.143,
+      "away_edge": -0.143,
+      "home_ev": 0.5663,
+      "away_ev": -0.2068,
+      "home_kelly": 0.0452,
+      "away_kelly": 0.0,
+      "best_bet": {
+        "side": "home",
+        "team": "Sacramento Kings",
+        "odds": 313,
+        "edge": 0.143,
+        "ev": 0.5663,
+        "strength": "strong"
+      },
+      "justification": "Sacramento Kings's avg point differential is +2.6 vs Philadelphia 76ers's -9.8 over the last 10 games. Sacramento Kings have a 2-day rest edge over Philadelphia 76ers. Model prices Sacramento Kings at 71.3% \u2014 a +14.3% edge over the market line."
+    },
+    {
+      "id": "d71e6cdb6fb61191229763c7fbf314cb",
+      "sport": "basketball_nba",
+      "sport_label": "NBA",
+      "commence_time": "2026-12-30T03:40:00Z",
+      "home_team": "Los Angeles Lakers",
+      "away_team": "Houston Rockets",
+      "home_odds": 102,
+      "away_odds": -116,
+      "spread": {
+        "point": 1.5,
+        "price": -115
+      },
+      "total": {
+        "line": 225.5,
+        "over": -105,
+        "under": -115
+      },
+      "model_home_prob": 0.5128,
+      "model_away_prob": 0.4872,
+      "model_home_prob_shrunk": 0.4896,
+      "model_away_prob_shrunk": 0.5104,
+      "home_no_vig_prob": 0.4797,
+      "away_no_vig_prob": 0.5203,
+      "home_edge": 0.0099,
+      "away_edge": -0.0099,
+      "home_ev": -0.011,
+      "away_ev": -0.0496,
+      "home_kelly": 0.0,
+      "away_kelly": 0.0,
+      "best_bet": null
+    },
+    {
+      "id": "c19bc0f5ff3f1da6ee3a1f6bc9ea570d",
+      "sport": "americanfootball_ncaaf",
+      "sport_label": "CFB",
+      "commence_time": "2026-12-29T22:30:00Z",
+      "home_team": "Clemson Tigers",
+      "away_team": "Oklahoma State Cowboys",
+      "home_odds": -210,
+      "away_odds": 180,
+      "spread": {
+        "point": -5.5,
+        "price": -108
+      },
+      "total": {
+        "line": 50.5,
+        "over": -105,
+        "under": -115
+      },
+      "model_home_prob": 0.2347,
+      "model_away_prob": 0.7653,
+      "model_home_prob_shrunk": 0.5288,
+      "model_away_prob_shrunk": 0.4712,
+      "home_no_vig_prob": 0.6548,
+      "away_no_vig_prob": 0.3452,
+      "home_edge": -0.126,
+      "away_edge": 0.126,
+      "home_ev": -0.2194,
+      "away_ev": 0.3195,
+      "home_kelly": 0.0,
+      "away_kelly": 0.0444,
+      "best_bet": {
+        "side": "away",
+        "team": "Oklahoma State Cowboys",
+        "odds": 180,
+        "edge": 0.126,
+        "ev": 0.3195,
+        "strength": "strong"
+      },
+      "spread_analysis": {
+        "line": -5.5,
+        "odds": -108,
+        "model_p_home_covers": 0.397,
+        "model_p_away_covers": 0.603,
+        "home_edge": -0.103,
+        "away_edge": 0.103,
+        "home_ev": -0.2354,
+        "away_ev": 0.1613,
+        "best_ats_bet": null
+      },
+      "justification": "Oklahoma State rate +14.3 in SP+ vs Clemson at +2.6 \u2014 a 11.7-point gap. Oklahoma State avg +7.3 pt diff over last 6 vs Clemson's +7.7. Model prices Oklahoma State at 76.5% \u2014 a +12.6% edge over market.",
+      "home_ranked": false,
+      "away_ranked": false
+    },
+    {
+      "id": "6c1917fc0261e4f15e82c480e4eccedc",
+      "sport": "americanfootball_ncaaf",
+      "sport_label": "CFB",
+      "commence_time": "2026-12-30T02:00:00Z",
+      "home_team": "Oregon Ducks",
+      "away_team": "Houston Cougars",
+      "home_odds": -192,
+      "away_odds": 180,
+      "spread": {
+        "point": -5.5,
+        "price": -108
+      },
+      "total": {
+        "line": 60.5,
+        "over": -112,
+        "under": -108
+      },
+      "model_home_prob": 0.6932,
+      "model_away_prob": 0.3068,
+      "model_home_prob_shrunk": 0.6616,
+      "model_away_prob_shrunk": 0.3384,
+      "home_no_vig_prob": 0.648,
+      "away_no_vig_prob": 0.352,
+      "home_edge": 0.0136,
+      "away_edge": -0.0136,
+      "home_ev": 0.0061,
+      "away_ev": -0.0524,
+      "home_kelly": 0.003,
+      "away_kelly": 0.0,
+      "best_bet": null,
+      "spread_analysis": {
+        "line": -5.5,
+        "odds": -108,
+        "model_p_home_covers": 0.5333,
+        "model_p_away_covers": 0.4667,
+        "home_edge": 0.0333,
+        "away_edge": -0.0333,
+        "home_ev": 0.0271,
+        "away_ev": -0.1012,
+        "best_ats_bet": null
+      },
+      "home_ranked": true,
+      "away_ranked": true
+    }
+  ]
+}
