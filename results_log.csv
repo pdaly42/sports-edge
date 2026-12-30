@@ -412,3 +412,6 @@ date,sport,game_id,away_team,home_team,away_score,home_score,pick_type,side,team
 2026-12-28,americanfootball_nfl,ca92c191ebf7361ea56f9bbc09a5f51b,New York Giants,Detroit Lions,10,17,ml,away,New York Giants,280,0.0904,0.3168,moderate,0.5574,loss,-1.0,2026-12-29T10:37:51
 2026-12-28,americanfootball_nfl,ca92c191ebf7361ea56f9bbc09a5f51b,New York Giants,Detroit Lions,10,17,ats,ats-away,New York Giants +7.0,-114,0.0492,0.031,moderate,0.5492,push,0.0,2026-12-29T10:37:51
 2026-12-28,americanfootball_ncaaf,300f25965fc41a09de342864c6acebca,Duke Blue Devils,Arizona Wildcats,14,24,ats,ats-home,Arizona Wildcats -4.5,-110,0.1133,0.1708,strong,0.6133,win,0.9091,2026-12-29T10:37:51
+2026-12-29,basketball_nba,0fbfb5212bfa372cab98c23f8177d015,San Antonio Spurs,Memphis Grizzlies,123,104,ml,home,Memphis Grizzlies,156,0.0978,0.2265,moderate,0.7072,loss,-1.0,2026-12-30T10:26:57
+2026-12-29,basketball_nba,c8bd3a929fd86a39fe412323fdc811af,Philadelphia 76ers,Sacramento Kings,128,85,ml,home,Sacramento Kings,313,0.143,0.5663,strong,0.7128,loss,-1.0,2026-12-30T10:26:57
+2026-12-29,americanfootball_ncaaf,c19bc0f5ff3f1da6ee3a1f6bc9ea570d,Oklahoma State Cowboys,Clemson Tigers,44,21,ml,away,Oklahoma State Cowboys,180,0.126,0.3195,strong,0.7653,win,1.8,2026-12-30T10:26:57
