@@ -1,0 +1,358 @@
+{
+  "generated_at": "2026-12-30T20:01:06.704696+00:00",
+  "date": "2026-12-30",
+  "odds_available": true,
+  "games": [
+    {
+      "id": "9a72878e17a23550f37b45ef493181a6",
+      "sport": "basketball_nba",
+      "sport_label": "NBA",
+      "commence_time": "2026-12-31T00:10:00Z",
+      "home_team": "Detroit Pistons",
+      "away_team": "New Orleans Pelicans",
+      "home_odds": -397,
+      "away_odds": 320,
+      "spread": {
+        "point": -9.5,
+        "price": -112
+      },
+      "total": {
+        "line": 218.5,
+        "over": -105,
+        "under": -115
+      },
+      "model_home_prob": 0.777,
+      "model_away_prob": 0.223,
+      "model_home_prob_shrunk": 0.7724,
+      "model_away_prob_shrunk": 0.2276,
+      "home_no_vig_prob": 0.7704,
+      "away_no_vig_prob": 0.2296,
+      "home_edge": 0.002,
+      "away_edge": -0.002,
+      "home_ev": -0.0331,
+      "away_ev": -0.0439,
+      "home_kelly": 0.0,
+      "away_kelly": 0.0,
+      "best_bet": null
+    },
+    {
+      "id": "4e10de9a396f152d6bb6b718c7a30d2f",
+      "sport": "basketball_nba",
+      "sport_label": "NBA",
+      "commence_time": "2026-12-31T00:40:00Z",
+      "home_team": "Toronto Raptors",
+      "away_team": "Washington Wizards",
+      "home_odds": -300,
+      "away_odds": 263,
+      "spread": {
+        "point": -8.5,
+        "price": -110
+      },
+      "total": {
+        "line": 217.5,
+        "over": -110,
+        "under": -110
+      },
+      "model_home_prob": 0.3824,
+      "model_away_prob": 0.6176,
+      "model_home_prob_shrunk": 0.6267,
+      "model_away_prob_shrunk": 0.3733,
+      "home_no_vig_prob": 0.7314,
+      "away_no_vig_prob": 0.2686,
+      "home_edge": -0.1047,
+      "away_edge": 0.1047,
+      "home_ev": -0.1644,
+      "away_ev": 0.3552,
+      "home_kelly": 0.0,
+      "away_kelly": 0.0338,
+      "best_bet": {
+        "side": "away",
+        "team": "Washington Wizards",
+        "odds": 263,
+        "edge": 0.1047,
+        "ev": 0.3552,
+        "strength": "moderate"
+      },
+      "justification": "Washington Wizards's avg point differential is -17.3 vs Toronto Raptors's +4.6 over the last 10 games. Model prices Washington Wizards at 61.8% \u2014 a +10.5% edge over the market line."
+    },
+    {
+      "id": "79a6bc9f88e9fe5c3bd2da5b741ff0b6",
+      "sport": "basketball_nba",
+      "sport_label": "NBA",
+      "commence_time": "2026-12-31T01:10:00Z",
+      "home_team": "Chicago Bulls",
+      "away_team": "Boston Celtics",
+      "home_odds": 450,
+      "away_odds": -560,
+      "spread": {
+        "point": 11.5,
+        "price": -105
+      },
+      "total": {
+        "line": 226.5,
+        "over": -110,
+        "under": -110
+      },
+      "model_home_prob": 0.4674,
+      "model_away_prob": 0.5326,
+      "model_home_prob_shrunk": 0.2637,
+      "model_away_prob_shrunk": 0.7363,
+      "home_no_vig_prob": 0.1765,
+      "away_no_vig_prob": 0.8235,
+      "home_edge": 0.0873,
+      "away_edge": -0.0873,
+      "home_ev": 0.4506,
+      "away_ev": -0.1323,
+      "home_kelly": 0.025,
+      "away_kelly": 0.0,
+      "best_bet": {
+        "side": "home",
+        "team": "Chicago Bulls",
+        "odds": 450,
+        "edge": 0.0873,
+        "ev": 0.4506,
+        "strength": "moderate"
+      },
+      "justification": "Chicago Bulls's avg point differential is +4.7 vs Boston Celtics's +9.9 over the last 10 games. Model prices Chicago Bulls at 46.7% \u2014 a +8.7% edge over the market line."
+    },
+    {
+      "id": "3a1916abebfd93832e2e4509c09135a8",
+      "sport": "basketball_nba",
+      "sport_label": "NBA",
+      "commence_time": "2026-12-31T02:10:00Z",
+      "home_team": "Utah Jazz",
+      "away_team": "New York Knicks",
+      "home_odds": 172,
+      "away_odds": -203,
+      "spread": {
+        "point": 4.5,
+        "price": -105
+      },
+      "total": {
+        "line": 225.5,
+        "over": -110,
+        "under": -110
+      },
+      "model_home_prob": 0.5093,
+      "model_away_prob": 0.4907,
+      "model_home_prob_shrunk": 0.4008,
+      "model_away_prob_shrunk": 0.5992,
+      "home_no_vig_prob": 0.3543,
+      "away_no_vig_prob": 0.6457,
+      "home_edge": 0.0465,
+      "away_edge": -0.0465,
+      "home_ev": 0.0902,
+      "away_ev": -0.1056,
+      "home_kelly": 0.0131,
+      "away_kelly": 0.0,
+      "best_bet": null
+    },
+    {
+      "id": "2067f17f6f4960ab53cebd83111bac60",
+      "sport": "basketball_nba",
+      "sport_label": "NBA",
+      "commence_time": "2026-12-31T02:10:00Z",
+      "home_team": "Phoenix Suns",
+      "away_team": "Philadelphia 76ers",
+      "home_odds": -148,
+      "away_odds": 130,
+      "spread": {
+        "point": -3.5,
+        "price": -114
+      },
+      "total": {
+        "line": 221.5,
+        "over": -115,
+        "under": -105
+      },
+      "model_home_prob": 0.5254,
+      "model_away_prob": 0.4746,
+      "model_home_prob_shrunk": 0.5626,
+      "model_away_prob_shrunk": 0.4374,
+      "home_no_vig_prob": 0.5785,
+      "away_no_vig_prob": 0.4215,
+      "home_edge": -0.0159,
+      "away_edge": 0.0159,
+      "home_ev": -0.0573,
+      "away_ev": 0.0061,
+      "home_kelly": 0.0,
+      "away_kelly": 0.0012,
+      "best_bet": null
+    },
+    {
+      "id": "9391e1cfef8d16e9f36568a37301f825",
+      "sport": "basketball_nba",
+      "sport_label": "NBA",
+      "commence_time": "2026-12-31T03:10:00Z",
+      "home_team": "Golden State Warriors",
+      "away_team": "Houston Rockets",
+      "home_odds": 265,
+      "away_odds": -308,
+      "spread": {
+        "point": 8.5,
+        "price": -114
+      },
+      "total": {
+        "line": 221.5,
+        "over": -115,
+        "under": -105
+      },
+      "model_home_prob": 0.4191,
+      "model_away_prob": 0.5809,
+      "model_home_prob_shrunk": 0.3121,
+      "model_away_prob_shrunk": 0.6879,
+      "home_no_vig_prob": 0.2663,
+      "away_no_vig_prob": 0.7337,
+      "home_edge": 0.0458,
+      "away_edge": -0.0458,
+      "home_ev": 0.1393,
+      "away_ev": -0.0888,
+      "home_kelly": 0.0131,
+      "away_kelly": 0.0,
+      "best_bet": null
+    },
+    {
+      "id": "bf2ce709283431569460ec0071bc947b",
+      "sport": "americanfootball_ncaaf",
+      "sport_label": "CFB",
+      "commence_time": "2026-12-30T16:32:40Z",
+      "home_team": "Auburn Tigers",
+      "away_team": "Louisville Cardinals",
+      "home_odds": null,
+      "away_odds": null,
+      "spread": {
+        "point": -44.5,
+        "price": 880
+      },
+      "total": {
+        "line": 78.5,
+        "over": 630,
+        "under": -1400
+      },
+      "model_home_prob": 0.7095,
+      "model_away_prob": 0.2905,
+      "model_home_prob_shrunk": null,
+      "model_away_prob_shrunk": null,
+      "home_no_vig_prob": null,
+      "away_no_vig_prob": null,
+      "home_edge": null,
+      "away_edge": null,
+      "home_ev": null,
+      "away_ev": null,
+      "home_kelly": null,
+      "away_kelly": null,
+      "best_bet": null,
+      "spread_analysis": {
+        "line": -44.5,
+        "odds": 880,
+        "model_p_home_covers": 0.016,
+        "model_p_away_covers": 0.984,
+        "home_edge": -0.484,
+        "away_edge": 0.484,
+        "home_ev": -0.8432,
+        "away_ev": 8.6432,
+        "best_ats_bet": null
+      },
+      "home_ranked": true,
+      "away_ranked": false
+    },
+    {
+      "id": "2e4a59a16f781cbe48729602229c826b",
+      "sport": "americanfootball_ncaaf",
+      "sport_label": "CFB",
+      "commence_time": "2026-12-30T20:10:00Z",
+      "home_team": "Kentucky Wildcats",
+      "away_team": "Penn State Nittany Lions",
+      "home_odds": -135,
+      "away_odds": 120,
+      "spread": {
+        "point": -2.5,
+        "price": -120
+      },
+      "total": {
+        "line": 44.5,
+        "over": -114,
+        "under": -108
+      },
+      "model_home_prob": 0.431,
+      "model_away_prob": 0.569,
+      "model_home_prob_shrunk": 0.5201,
+      "model_away_prob_shrunk": 0.4799,
+      "home_no_vig_prob": 0.5583,
+      "away_no_vig_prob": 0.4417,
+      "home_edge": -0.0382,
+      "away_edge": 0.0382,
+      "home_ev": -0.0947,
+      "away_ev": 0.0558,
+      "home_kelly": 0.0,
+      "away_kelly": 0.0116,
+      "best_bet": null,
+      "spread_analysis": {
+        "line": -2.5,
+        "odds": -120,
+        "model_p_home_covers": 0.4597,
+        "model_p_away_covers": 0.5403,
+        "home_edge": -0.0403,
+        "away_edge": 0.0403,
+        "home_ev": -0.1572,
+        "away_ev": -0.0094,
+        "best_ats_bet": null
+      },
+      "home_ranked": false,
+      "away_ranked": false
+    },
+    {
+      "id": "3a6f1aa778073678bf480e7ea6a4f2a5",
+      "sport": "americanfootball_ncaaf",
+      "sport_label": "CFB",
+      "commence_time": "2026-12-31T00:30:00Z",
+      "home_team": "Utah Utes",
+      "away_team": "Miami Hurricanes",
+      "home_odds": -108,
+      "away_odds": -110,
+      "spread": {
+        "point": 1.5,
+        "price": -120
+      },
+      "total": {
+        "line": 61.5,
+        "over": -108,
+        "under": -112
+      },
+      "model_home_prob": 0.5421,
+      "model_away_prob": 0.4579,
+      "model_home_prob_shrunk": 0.5111,
+      "model_away_prob_shrunk": 0.4889,
+      "home_no_vig_prob": 0.4978,
+      "away_no_vig_prob": 0.5022,
+      "home_edge": 0.0133,
+      "away_edge": -0.0133,
+      "home_ev": -0.0157,
+      "away_ev": -0.0666,
+      "home_kelly": 0.0,
+      "away_kelly": 0.0,
+      "best_bet": null,
+      "spread_analysis": {
+        "line": 1.5,
+        "odds": -120,
+        "model_p_home_covers": 0.5473,
+        "model_p_away_covers": 0.4527,
+        "home_edge": 0.0473,
+        "away_edge": -0.0473,
+        "home_ev": 0.0034,
+        "away_ev": -0.17,
+        "best_ats_bet": {
+          "side": "home",
+          "team": "Utah Utes",
+          "line": 1.5,
+          "odds": -120,
+          "edge": 0.0473,
+          "ev": 0.0034,
+          "strength": "moderate"
+        }
+      },
+      "home_ranked": true,
+      "away_ranked": true
+    }
+  ]
+}
