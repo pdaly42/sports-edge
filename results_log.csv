@@ -415,3 +415,6 @@ date,sport,game_id,away_team,home_team,away_score,home_score,pick_type,side,team
 2026-12-29,basketball_nba,0fbfb5212bfa372cab98c23f8177d015,San Antonio Spurs,Memphis Grizzlies,123,104,ml,home,Memphis Grizzlies,156,0.0978,0.2265,moderate,0.7072,loss,-1.0,2026-12-30T10:26:57
 2026-12-29,basketball_nba,c8bd3a929fd86a39fe412323fdc811af,Philadelphia 76ers,Sacramento Kings,128,85,ml,home,Sacramento Kings,313,0.143,0.5663,strong,0.7128,loss,-1.0,2026-12-30T10:26:57
 2026-12-29,americanfootball_ncaaf,c19bc0f5ff3f1da6ee3a1f6bc9ea570d,Oklahoma State Cowboys,Clemson Tigers,44,21,ml,away,Oklahoma State Cowboys,180,0.126,0.3195,strong,0.7653,win,1.8,2026-12-30T10:26:57
+2026-12-30,basketball_nba,4e10de9a396f152d6bb6b718c7a30d2f,Washington Wizards,Toronto Raptors,100,113,ml,away,Washington Wizards,263,0.1047,0.3552,moderate,0.6176,loss,-1.0,2026-12-31T10:25:16
+2026-12-30,basketball_nba,79a6bc9f88e9fe5c3bd2da5b741ff0b6,Boston Celtics,Chicago Bulls,115,100,ml,home,Chicago Bulls,450,0.0873,0.4506,moderate,0.4674,loss,-1.0,2026-12-31T10:25:16
+2026-12-30,americanfootball_ncaaf,3a6f1aa778073678bf480e7ea6a4f2a5,Miami Hurricanes,Utah Utes,18,35,ats,ats-home,Utah Utes +1.5,-120,0.0473,0.0034,moderate,0.5473,win,0.8333,2026-12-31T10:25:16
