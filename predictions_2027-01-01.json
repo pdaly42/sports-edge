@@ -1,0 +1,215 @@
+{
+  "generated_at": "2027-01-01T20:39:16.338441+00:00",
+  "date": "2027-01-01",
+  "odds_available": true,
+  "games": [
+    {
+      "id": "6aaf2faa33b42f9639075b084d480ddb",
+      "sport": "basketball_nba",
+      "sport_label": "NBA",
+      "commence_time": "2027-01-01T22:10:00Z",
+      "home_team": "Washington Wizards",
+      "away_team": "San Antonio Spurs",
+      "home_odds": 450,
+      "away_odds": -534,
+      "spread": {
+        "point": 11.5,
+        "price": -104
+      },
+      "total": {
+        "line": 216.5,
+        "over": -110,
+        "under": -110
+      },
+      "model_home_prob": 0.4345,
+      "model_away_prob": 0.5655,
+      "model_home_prob_shrunk": 0.2546,
+      "model_away_prob_shrunk": 0.7454,
+      "home_no_vig_prob": 0.1775,
+      "away_no_vig_prob": 0.8225,
+      "home_edge": 0.0771,
+      "away_edge": -0.0771,
+      "home_ev": 0.4005,
+      "away_ev": -0.115,
+      "home_kelly": 0.0222,
+      "away_kelly": 0.0,
+      "best_bet": null
+    },
+    {
+      "id": "fd7f1e2627194d4c3aac56e52b2313f2",
+      "sport": "basketball_nba",
+      "sport_label": "NBA",
+      "commence_time": "2027-01-02T00:40:00Z",
+      "home_team": "Detroit Pistons",
+      "away_team": "Orlando Magic",
+      "home_odds": -245,
+      "away_odds": 212,
+      "spread": {
+        "point": -6.5,
+        "price": -112
+      },
+      "total": {
+        "line": 211.5,
+        "over": -112,
+        "under": -108
+      },
+      "model_home_prob": 0.657,
+      "model_away_prob": 0.343,
+      "model_home_prob_shrunk": 0.6794,
+      "model_away_prob_shrunk": 0.3206,
+      "home_no_vig_prob": 0.689,
+      "away_no_vig_prob": 0.311,
+      "home_edge": -0.0096,
+      "away_edge": 0.0096,
+      "home_ev": -0.0433,
+      "away_ev": 0.0002,
+      "home_kelly": 0.0,
+      "away_kelly": 0.0,
+      "best_bet": null
+    },
+    {
+      "id": "4bf3ad85e25b0ca7e0a5a6931312fc6c",
+      "sport": "basketball_nba",
+      "sport_label": "NBA",
+      "commence_time": "2027-01-02T00:40:00Z",
+      "home_team": "Toronto Raptors",
+      "away_team": "Los Angeles Clippers",
+      "home_odds": -375,
+      "away_odds": 315,
+      "spread": {
+        "point": -9.5,
+        "price": -115
+      },
+      "total": {
+        "line": 218.5,
+        "over": -112,
+        "under": -108
+      },
+      "model_home_prob": 0.4698,
+      "model_away_prob": 0.5302,
+      "model_home_prob_shrunk": 0.6772,
+      "model_away_prob_shrunk": 0.3228,
+      "home_no_vig_prob": 0.7662,
+      "away_no_vig_prob": 0.2338,
+      "home_edge": -0.0889,
+      "away_edge": 0.0889,
+      "home_ev": -0.1422,
+      "away_ev": 0.3394,
+      "home_kelly": 0.0,
+      "away_kelly": 0.0269,
+      "best_bet": {
+        "side": "away",
+        "team": "Los Angeles Clippers",
+        "odds": 315,
+        "edge": 0.0889,
+        "ev": 0.3394,
+        "strength": "moderate"
+      },
+      "justification": "Los Angeles Clippers's avg point differential is +5.1 vs Toronto Raptors's +4.6 over the last 10 games. Model prices Los Angeles Clippers at 53.0% \u2014 a +8.9% edge over the market line."
+    },
+    {
+      "id": "8e77ce35933c6111ecd32e5cfd7bf93f",
+      "sport": "basketball_nba",
+      "sport_label": "NBA",
+      "commence_time": "2027-01-02T01:10:00Z",
+      "home_team": "Milwaukee Bucks",
+      "away_team": "Philadelphia 76ers",
+      "home_odds": 440,
+      "away_odds": -545,
+      "spread": {
+        "point": 12.5,
+        "price": -118
+      },
+      "total": {
+        "line": 229.5,
+        "over": -114,
+        "under": -106
+      },
+      "model_home_prob": 0.7003,
+      "model_away_prob": 0.2997,
+      "model_home_prob_shrunk": 0.3359,
+      "model_away_prob_shrunk": 0.6641,
+      "home_no_vig_prob": 0.1798,
+      "away_no_vig_prob": 0.8202,
+      "home_edge": 0.1562,
+      "away_edge": -0.1562,
+      "home_ev": 0.814,
+      "away_ev": -0.2141,
+      "home_kelly": 0.0463,
+      "away_kelly": 0.0,
+      "best_bet": {
+        "side": "home",
+        "team": "Milwaukee Bucks",
+        "odds": 440,
+        "edge": 0.1562,
+        "ev": 0.814,
+        "strength": "strong"
+      },
+      "justification": "Milwaukee Bucks's avg point differential is +1.8 vs Philadelphia 76ers's -9.8 over the last 10 games. Philadelphia 76ers have a 1-day rest edge over Milwaukee Bucks. Model prices Milwaukee Bucks at 70.0% \u2014 a +15.6% edge over the market line."
+    },
+    {
+      "id": "73848306120bddb1683f27c1ce84357a",
+      "sport": "basketball_nba",
+      "sport_label": "NBA",
+      "commence_time": "2027-01-02T01:40:00Z",
+      "home_team": "Houston Rockets",
+      "away_team": "Dallas Mavericks",
+      "home_odds": -700,
+      "away_odds": 525,
+      "spread": {
+        "point": -13.5,
+        "price": -106
+      },
+      "total": {
+        "line": 219.5,
+        "over": -110,
+        "under": -110
+      },
+      "model_home_prob": 0.6465,
+      "model_away_prob": 0.3535,
+      "model_home_prob_shrunk": 0.7857,
+      "model_away_prob_shrunk": 0.2143,
+      "home_no_vig_prob": 0.8454,
+      "away_no_vig_prob": 0.1546,
+      "home_edge": -0.0597,
+      "away_edge": 0.0597,
+      "home_ev": -0.102,
+      "away_ev": 0.3391,
+      "home_kelly": 0.0,
+      "away_kelly": 0.0161,
+      "best_bet": null
+    },
+    {
+      "id": "1ab2241c43e97bc22420e000a1521e9e",
+      "sport": "basketball_nba",
+      "sport_label": "NBA",
+      "commence_time": "2027-01-02T02:40:00Z",
+      "home_team": "Utah Jazz",
+      "away_team": "Boston Celtics",
+      "home_odds": 242,
+      "away_odds": -295,
+      "spread": {
+        "point": 7.5,
+        "price": -110
+      },
+      "total": {
+        "line": 223.5,
+        "over": -115,
+        "under": -105
+      },
+      "model_home_prob": 0.3136,
+      "model_away_prob": 0.6864,
+      "model_home_prob_shrunk": 0.291,
+      "model_away_prob_shrunk": 0.709,
+      "home_no_vig_prob": 0.2814,
+      "away_no_vig_prob": 0.7186,
+      "home_edge": 0.0097,
+      "away_edge": -0.0097,
+      "home_ev": -0.0047,
+      "away_ev": -0.0507,
+      "home_kelly": 0.0,
+      "away_kelly": 0.0,
+      "best_bet": null
+    }
+  ]
+}
