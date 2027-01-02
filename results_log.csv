@@ -419,3 +419,4 @@ date,sport,game_id,away_team,home_team,away_score,home_score,pick_type,side,team
 2026-12-30,basketball_nba,79a6bc9f88e9fe5c3bd2da5b741ff0b6,Boston Celtics,Chicago Bulls,115,100,ml,home,Chicago Bulls,450,0.0873,0.4506,moderate,0.4674,loss,-1.0,2026-12-31T10:25:16
 2026-12-30,americanfootball_ncaaf,3a6f1aa778073678bf480e7ea6a4f2a5,Miami Hurricanes,Utah Utes,18,35,ats,ats-home,Utah Utes +1.5,-120,0.0473,0.0034,moderate,0.5473,win,0.8333,2026-12-31T10:25:16
 2026-12-31,americanfootball_ncaaf,6fb5560b2b032d7240a494cbc5000df2,USC Trojans,Ole Miss Rebels,24,35,ats,ats-home,Ole Miss Rebels -7.5,-115,0.0566,0.0406,moderate,0.5566,win,0.8696,2027-01-01T10:50:22
+2027-01-01,basketball_nba,8e77ce35933c6111ecd32e5cfd7bf93f,Philadelphia 76ers,Milwaukee Bucks,113,101,ml,home,Milwaukee Bucks,440,0.1562,0.814,strong,0.7003,loss,-1.0,2027-01-02T10:01:41
